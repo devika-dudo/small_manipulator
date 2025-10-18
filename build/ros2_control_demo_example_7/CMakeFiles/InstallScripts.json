@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/devika/old_arm/build/ros2_control_demo_example_7/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

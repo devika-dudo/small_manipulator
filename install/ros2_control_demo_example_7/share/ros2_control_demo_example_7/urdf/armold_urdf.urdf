@@ -1,0 +1,600 @@
+<?xml version="1.0"?>
+<robot name="armold_urdf">
+   <link name="world"/>
+    <joint name="base_joint" type="fixed">
+       <parent link="world"/>
+       <child link="base_link"/>
+       <origin rpy="0 0 0" xyz="0.0 0.0 -0.17"/>
+    </joint>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.692825234889162 -1.32469038272093 0.0433556309222438" rpy="0 0 0" />
+      <mass value="0.330421551914206" />
+      <inertia ixx="0.000454415747638749" ixy="-3.0577428202054E-10" ixz="1.0904138289302E-09" iyy="0.000454153504437097" iyz="-7.09304902725621E-10" izz="0.000231308807259434" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/base_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <link name="link_1">
+    <inertial>
+      <origin xyz="0.0079633474393912 0.133747356688355 -7.71788853382027E-07" rpy="0 0 0" />
+      <mass value="0.200539500618682" />
+      <inertia ixx="8.46156080228151E-05" ixy="-3.14612787243862E-05" ixz="5.67765649055609E-10" iyy="0.000102689247973932" iyz="4.13521049100571E-10" izz="0.000121877579221362" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link_1.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_1" type="revolute">
+    <origin xyz="0.692825851405331 -1.32469078570197 0.00370000000000006" rpy="1.5707963267949 0 -1.5707963267949" />
+    <parent link="base_link" />
+    <child link="link_1" />
+    <axis xyz="0 1 0" />
+    <limit lower="-3.14" upper="3.14" effort="0" velocity="0" />
+  </joint>
+  
+  <link name="link_2">
+    <inertial>
+      <origin xyz="-0.108518968410346 -0.0338200728686588 0.0789103538645262" rpy="0 0 0" />
+      <mass value="0.307256285405266" />
+      <inertia ixx="0.000604274968917933" ixy="8.83170764207801E-05" ixz="0.000594206009820185" iyy="0.00136087938541184" iyz="-6.42226626971789E-05" izz="0.000989373733958594" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link_2.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_2" type="revolute">
+    <origin xyz="0.0500147404347075 0.141880495035633 0" rpy="1.5707963267949 -1.5707963267949 0" />
+    <parent link="link_1" />
+    <child link="link_2" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-1.0" upper="3.14" effort="0" velocity="0" />
+  </joint>
+  
+  <link name="link_3">
+    <inertial>
+      <origin xyz="0.0814030485323396 -0.0337470442425991 0.106832908395379" rpy="0 0 0" />
+      <mass value="0.307256314938404" />
+      <inertia ixx="0.000962936684035254" ixy="-6.61560476704052E-05" ixz="-0.000602131269323291" iyy="0.00136087947851401" iyz="-8.68760034187436E-05" izz="0.00063071210175143" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link_3.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_3" type="revolute">
+    <origin xyz="-0.161128777580856 0.00860251076217677 0.11716464632557" rpy="3.14159265358979 0 0" />
+    <parent link="link_2" />
+    <child link="link_3" />
+    <axis xyz="0 -1 0" />
+    <limit lower="-1.0" upper="6.28" effort="0" velocity="0" />
+  </joint>
+  
+  <link name="link_4">
+    <inertial>
+      <origin xyz="0.00430929185038598 0.0379849286084211 0.000170115653601921" rpy="0 0 0" />
+      <mass value="0.169391732533818" />
+      <inertia ixx="4.26877339270722E-05" ixy="-5.87233855791286E-06" ixz="-9.67338691561395E-07" iyy="5.95896013291755E-05" iyz="-3.81082130259146E-07" izz="5.75424964348021E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link_4.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_4" type="revolute">
+    <origin xyz="0.12081154012542 0.00867554065642828 0.158585125925524" rpy="0 0 0" />
+    <parent link="link_3" />
+    <child link="link_4" />
+    <axis xyz="0 1 0" />
+    <limit lower="-3.14" upper="3.14" effort="0" velocity="0" />
+  </joint>
+  
+  <link name="link_5">
+    <inertial>
+      <origin xyz="0.0175648279496781 -0.000434499482322659 0.0133667783692957" rpy="0 0 0" />
+      <mass value="0.078942480735875" />
+      <inertia ixx="3.99118887677604E-05" ixy="-9.43456055203751E-09" ixz="3.72693930219524E-06" iyy="2.05170462467437E-05" iyz="8.27730402670883E-08" izz="3.72110555534818E-05" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link_5.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link_5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_5" type="revolute">
+    <origin xyz="0.0503461788287 0.0437925537907522 0.00315957261808875" rpy="0 -0.0648106434604988 0" />
+    <parent link="link_4" />
+    <child link="link_5" />
+    <axis xyz="1 0 0" />
+    <limit lower="-3.14" upper="3.14" effort="0" velocity="0" />
+  </joint>
+
+  <!-- GRIPPER ACTUATOR -->
+  <link name="gripper_actuator">
+    <inertial>
+      <origin xyz="-0.000122319919775515 -0.00188469980057127 -2.22044604925031E-16" rpy="0 0 0" />
+      <mass value="0.00196356527485221" />
+      <inertia ixx="5.74092775006395E-08" ixy="-1.89188435600857E-10" ixz="4.47700861778458E-23" iyy="5.45065492485102E-08" iyz="7.97108581114326E-23" izz="5.74215561214882E-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/55.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.0980392156862745 0.0980392156862745 0.0980392156862745 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/55.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_00" type="revolute">
+    <origin xyz="0.082242 0.035993 0.0067326" rpy="1.5708 0 3.1416" />
+    <parent link="link_4" />
+    <child link="gripper_actuator" />
+    <axis xyz="0.064765 0.9979 0" />
+    <limit lower="0" upper="1.7" effort="0" velocity="0" />
+  </joint>
+
+  <!-- GRIPPER FINGER 1 -->
+  <link name="gripper_finger_1">
+    <inertial>
+      <origin xyz="0.00591289991572497 -0.000552273268366044 -0.00162045147223713" rpy="0 0 0" />
+      <mass value="0.00196297735731265" />
+      <inertia ixx="6.75938453691609E-08" ixy="-8.47535685350563E-09" ixz="-1.78920142217272E-08" iyy="2.79785032533514E-07" iyz="-5.50063713281823E-10" izz="3.42111973307991E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link5_1.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.694117647058824 0.0941176470588235 0.0941176470588235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link5_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_6" type="revolute">
+    <origin xyz="0.0520607283331834 0.0132001709159131 0.00649975502184347" rpy="0 0.0648106434604988 0" />
+    <parent link="link_5" />
+    <child link="gripper_finger_1" />
+    <axis xyz="-0.0647652810067509 0 0.997900525291031" />
+    <limit lower="-3.14" upper="3.14" effort="0" velocity="0" />
+    <mimic joint="joint_00" multiplier="1" offset="0" />
+  </joint>
+
+  <!-- GRIPPER TIP 1 -->
+  <link name="gripper_tip_1">
+    <inertial>
+      <origin xyz="-0.0238174943842873 -0.0049678832285199 -0.00521411168320807" rpy="0 0 0" />
+      <mass value="0.00291661553253712" />
+      <inertia ixx="4.87950070932437E-08" ixy="5.77287502488166E-08" ixz="-1.20842188790455E-07" iyy="9.34530299396421E-07" iyz="7.84284416746474E-09" izz="8.97603585206022E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/6.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0.333333333333333 0.0274509803921569 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_6_actuator" type="revolute">
+    <origin xyz="0.0309340788369022 0.000228101412552695 0.00200766935964369" rpy="1.57079632679231 0 -3.14159265358648" />
+    <parent link="gripper_finger_1" />
+    <child link="gripper_tip_1" />
+    <axis xyz="0.0647652810067895 0.997900525291029 0" />
+    <limit lower="-3.14" upper="3.14" effort="0" velocity="0" />
+    <mimic joint="joint_6" multiplier="-1" offset="0" />
+  </joint>
+
+  <!-- GRIPPER FINGER 2 -->
+  <link name="gripper_finger_2">
+    <inertial>
+      <origin xyz="0.00530498575926908 -3.90357259869578E-05 -0.00200000000003531" rpy="0 0 0" />
+      <mass value="0.00213467819979801" />
+      <inertia ixx="7.98034091969292E-08" ixy="1.6059800437857E-09" ixz="4.81874331221212E-21" iyy="2.9804553874205E-07" iyz="-2.13970535909451E-19" izz="3.74646930639282E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link5_2.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.694117647058824 0.0941176470588235 0.0941176470588235 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link5_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_7" type="revolute">
+    <origin xyz="0.0520607283331833 -0.0137998290840871 0.00649975502191341" rpy="0 0 0" />
+    <parent link="link_5" />
+    <child link="gripper_finger_2" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-3.14" upper="3.14" effort="0" velocity="0" />
+    <mimic joint="joint_00" multiplier="1" offset="0" />
+  </joint>
+
+  <!-- GRIPPER TIP 2 -->
+  <link name="gripper_tip_2">
+    <inertial>
+      <origin xyz="-0.0238174943843175 -0.00496788322851757 0.00521411168303709" rpy="0 0 0" />
+      <mass value="0.00291661553253719" />
+      <inertia ixx="4.87950070916727E-08" ixy="5.77287502489195E-08" ixz="1.20842188784905E-07" iyy="9.3453029939643E-07" iyz="-7.8428441671046E-09" izz="8.97603585207615E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/7.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0.333333333333333 0.0274509803921569 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_7_actuator" type="revolute">
+    <origin xyz="0.030999160790984 -0.000228101412727444 0" rpy="1.5707963267921 -0.0648106434604987 3.14159265358979" />
+    <parent link="gripper_finger_2" />
+    <child link="gripper_tip_2" />
+    <axis xyz="0.0647652810067895 0.997900525291029 0" />
+    <limit lower="-3.14" upper="3.14" effort="0" velocity="0" />
+    <mimic joint="joint_7" multiplier="1" offset="0" />
+  </joint>
+
+  <!-- GRIPPER FINGER 3 -->
+  <link name="gripper_finger_3">
+    <inertial>
+      <origin xyz="0.0155000000000001 2.22044604925031E-16 -5.55111512312578E-17" rpy="0 0 0" />
+      <mass value="0.000408958603198868" />
+      <inertia ixx="1.15979024056617E-09" ixy="-6.56081857138128E-23" ixz="5.61477251638963E-23" iyy="5.72839622563411E-08" iyz="-2.62007120064763E-25" izz="5.7833163501282E-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link5_3.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.00392156862745098 0.235294117647059 0.823529411764706 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link5_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_8" type="revolute">
+    <origin xyz="0.0724610124263814 0.00493999551780488 0.00449975502188202" rpy="0 0 0.00812969006549465" />
+    <parent link="link_5" />
+    <child link="gripper_finger_3" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.14" upper="3.14" effort="0" velocity="0" />
+    <mimic joint="joint_00" multiplier="1" offset="0" />
+  </joint>
+
+  <!-- GRIPPER TIP 3 -->
+  <link name="gripper_tip_3">
+    <inertial>
+      <origin xyz="-0.00346022499196397 -0.00628910136530741 0.00302214751156038" rpy="0 0 0" />
+      <mass value="0.00291661553253712" />
+      <inertia ixx="4.87950070932437E-08" ixy="5.77287502488166E-08" ixz="-1.20842188790455E-07" iyy="9.34530299396421E-07" iyz="7.84284416746474E-09" izz="8.97603585206022E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/8.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0.333333333333333 0.0274509803921569 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/8.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_8_actuator" type="revolute">
+    <origin xyz="0.0309999999999999 0 0.00199999999999995" rpy="1.5707963267949 -0.0648106434604995 3.13346296352743" />
+    <parent link="gripper_finger_3" />
+    <child link="gripper_tip_3" />
+    <axis xyz="0.0647652810067895 0.997900525291029 0" />
+    <limit lower="-3.14" upper="3.14" effort="0" velocity="0" />
+    <mimic joint="joint_6" multiplier="-1" offset="0" />
+  </joint>
+
+  <!-- GRIPPER FINGER 4 -->
+  <link name="gripper_finger_4">
+    <inertial>
+      <origin xyz="0.0154999999999997 0 0" rpy="0 0 0" />
+      <mass value="0.00040895860319886" />
+      <inertia ixx="1.15979024056614E-09" ixy="-2.00262526562362E-22" ixz="-1.03136618610165E-22" iyy="5.72839622563401E-08" iyz="-1.08120086197617E-24" izz="5.7833163501281E-08" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link5_4.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.00392156862745098 0.235294117647059 0.823529411764706 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/link5_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_9" type="revolute">
+    <origin xyz="0.0724610124263836 -0.00553965368598841 0.00449975502187991" rpy="0 0 -0.00812969006627687" />
+    <parent link="link_5" />
+    <child link="gripper_finger_4" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.14" upper="3.14" effort="0" velocity="0" />
+    <mimic joint="joint_00" multiplier="-1" offset="0" />
+  </joint>
+
+  <!-- GRIPPER TIP 4 -->
+  <link name="gripper_tip_4">
+    <inertial>
+      <origin xyz="-0.00346022499194276 -0.00628910136530872 -0.00302214751160301" rpy="0 0 0" />
+      <mass value="0.00291661553253719" />
+      <inertia ixx="4.87950070916727E-08" ixy="5.77287502489195E-08" ixz="1.20842188784905E-07" iyy="9.3453029939643E-07" iyz="-7.8428441671046E-09" izz="8.97603585207615E-07" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/9.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0.333333333333333 0.0274509803921569 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://armold_urdf/meshes/9.STL" />
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="joint_9_actuator" type="revolute">
+    <origin xyz="0.0309999999999979 0 0.00199999999999997" rpy="1.5707963267949 -0.0648106434604976 -3.13346296352038" />
+    <parent link="gripper_finger_4" />
+    <child link="gripper_tip_4" />
+    <axis xyz="0.0647652810067895 0.997900525291029 0" />
+    <limit lower="-3.14" upper="3.14" effort="0" velocity="0" />
+    <mimic joint="joint_7" multiplier="1" offset="0" />
+  </joint>
+
+  <!-- END EFFECTOR FRAME -->
+  <link name="end_effector">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.001"/>
+      <inertia ixx="4.87950070916727E-08" ixy="5.77287502489195E-08" ixz="1.20842188784905E-07" iyy="9.3453029939643E-07" iyz="-7.8428441671046E-09" izz="8.97603585207615E-07"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.005 0.005"/>
+      </geometry>
+      <material name="end_effector_material">
+        <color rgba="1.0 0.0 0.0 0.1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.005 0.005 0.005"/>
+      </geometry>
+    </collision>
+  </link>
+  
+  <joint name="end_effector_joint" type="revolute">
+    <parent link="link_5"/>
+    <child link="end_effector"/>
+    <origin xyz="0.06 0 -0.0152" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.14159" upper="1.14159" effort="0" velocity="0"/>
+  </joint>
+  <ros2_control name="RealRobot" type="system">
+  <hardware>
+    <plugin>ros2_control_demo_example_7/RobotSystem</plugin>
+    <!--<plugin>ros2_control_demo_example_7/RobotSystem</plugin>-->
+    <param name="joint_1_name">joint_1</param>
+    <param name="joint_2_name">joint_2</param>
+    <param name="joint_3_name">joint_3</param>
+    <param name="joint_4_name">joint_4</param>
+    <param name="joint_5_name">joint_5</param>
+    <param name="joint_6_name">joint_6</param>
+    <param name="loop_rate">30</param>
+    <param name="device">/dev/ttyACM0</param>
+    <param name="baud_rate">115200</param>
+    <param name="timeout_ms">1000</param>
+    <param name="joint_1_enc_counts_per_rev">480400</param>
+    <param name="joint_2_enc_counts_per_rev">459048</param>
+    <param name="joint_3_enc_counts_per_rev">181328</param>
+    <param name="joint_4_enc_counts_per_rev">32976</param>
+    <param name="joint_5_enc_counts_per_rev">9120</param>
+    <param name="joint_6_enc_counts_per_rev">2680</param>
+  </hardware>
+  <joint name="joint_1">
+  
+     <command_interface name="position"/>
+        <param name="min">-3.14</param>
+        <param name="max">3.14</param>
+     <state_interface name="position">
+       <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+   </joint>
+   
+   <joint name="joint_2">
+     <command_interface name="position"/> 
+        <param name="min">0</param>
+          <param name="max">3.14</param>
+     <state_interface name="position">
+       <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+   </joint>
+       
+  <joint name="joint_3">
+     <command_interface name="position"/>
+        <param name="min">-6.28</param>
+          <param name="max">0</param>
+     <state_interface name="position">
+       <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+   </joint>
+   
+   <joint name="joint_4">
+     <command_interface name="position"/> 
+         <param name="min">-3.14</param>
+          <param name="max">3.14</param>
+     <state_interface name="position">
+       <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+   </joint>
+   
+   <joint name="joint_5">
+     <command_interface name="position"/> 
+        <param name="min">-3.14</param>
+          <param name="max">3.14</param>
+     <state_interface name="position">
+       <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+   </joint>
+   
+   <joint name="joint_6">
+     <command_interface name="position"/>
+         <param name="min">0</param>
+          <param name="max">10</param>
+     <state_interface name="position">
+       <param name="initial_value">0.0</param>
+      </state_interface>
+      <state_interface name="velocity"/>
+   </joint>
+   
+ 
+</ros2_control>
+  
+</robot>
+

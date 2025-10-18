@@ -1,0 +1,108 @@
+[  8%] [0mBuilt target moveit_servo_lib_parameters[0m
+[ 10%] [32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/collision_check.cpp.o[0m
+[ 13%] [32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/servo.cpp.o[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/servo_calcs.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/utilities.cpp.o[0m
+[ 21%] [1m[32mLinking CXX shared library libmoveit_servo_lib.so[0m
+[ 24%] [0mBuilt target moveit_servo_lib[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/pose_tracking.dir/src/pose_tracking.cpp.o[0m
+[ 29%] [1m[32mLinking CXX shared library libpose_tracking.so[0m
+[ 29%] [0mBuilt target pose_tracking[0m
+[ 32%] [32mBuilding CXX object CMakeFiles/servo_node.dir/src/servo_node.cpp.o[0m
+[ 35%] [1m[32mLinking CXX shared library libservo_node.so[0m
+[ 35%] [0mBuilt target servo_node[0m
+[ 40%] [0mBuilt target servo_controller_input[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/servo_node_main.dir/src/servo_node_main.cpp.o[0m
+[ 45%] [1m[32mLinking CXX executable servo_node_main[0m
+[ 45%] [0mBuilt target servo_node_main[0m
+[ 48%] [32mBuilding CXX object CMakeFiles/keyboard_servo_node.dir/src/teleop_demo/keyboard_servo_example.cpp.o[0m
+[ 51%] [1m[32mLinking CXX executable keyboard_servo_node[0m
+[ 51%] [0mBuilt target keyboard_servo_node[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/simple_keyboard.dir/src/teleop_demo/simple_keyboard.cpp.o[0m
+[ 56%] [1m[32mLinking CXX executable simple_keyboard[0m
+[ 56%] [0mBuilt target simple_keyboard[0m
+[ 59%] [32mBuilding CXX object CMakeFiles/servo_pose_tracking_demo.dir/src/cpp_interface_demo/pose_tracking_demo.cpp.o[0m
+[ 62%] [1m[32mLinking CXX executable servo_pose_tracking_demo[0m
+[ 62%] [0mBuilt target servo_pose_tracking_demo[0m
+[ 67%] [0mBuilt target fake_command_publisher[0m
+[ 72%] [0mBuilt target gtest_main[0m
+[ 78%] [0mBuilt target gtest[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/test_servo_integration.dir/test/test_servo_interface.cpp.o[0m
+[ 83%] [1m[32mLinking CXX executable test_servo_integration[0m
+[ 83%] [0mBuilt target test_servo_integration[0m
+[ 86%] [32mBuilding CXX object CMakeFiles/test_servo_collision.dir/test/test_servo_collision.cpp.o[0m
+[ 89%] [1m[32mLinking CXX executable test_servo_collision[0m
+[ 89%] [0mBuilt target test_servo_collision[0m
+[ 91%] [32mBuilding CXX object CMakeFiles/test_servo_pose_tracking.dir/test/pose_tracking_test.cpp.o[0m
+[ 94%] [1m[32mLinking CXX executable test_servo_pose_tracking[0m
+[ 94%] [0mBuilt target test_servo_pose_tracking[0m
+[ 97%] [32mBuilding CXX object CMakeFiles/servo_calcs_unit_tests.dir/test/servo_calcs_unit_tests.cpp.o[0m
+[100%] [1m[32mLinking CXX executable servo_calcs_unit_tests[0m
+[100%] [0mBuilt target servo_calcs_unit_tests[0m
+-- Install configuration: "Release"
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib.so.2.5.7
+-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib.so.2.5.7" to ""
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib.so
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib_parameters.so.2.5.7
+-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib_parameters.so.2.5.7" to ""
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib_parameters.so
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libpose_tracking.so
+-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/libpose_tracking.so" to ""
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libservo_node.so
+-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/libservo_node.so" to ""
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libservo_controller_input.so
+-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/libservo_controller_input.so" to ""
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/servo_node_main
+-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/servo_node_main" to ""
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/keyboard_servo_node
+-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/keyboard_servo_node" to ""
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/servo_pose_tracking_demo
+-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/servo_pose_tracking_demo" to ""
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/fake_command_publisher
+-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/fake_command_publisher" to ""
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/simple_keyboard
+-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/simple_keyboard" to ""
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/pose_tracking.h
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/servo_node.h
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/collision_check.h
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/servo_calcs.h
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/status_codes.h
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/servo_server.h
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/utilities.h
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/servo.h
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/enforce_limits.hpp
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/parameter_descriptor_builder.hpp
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/make_shared_from_pool.h
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/servo_parameters.h
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/launch
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/launch/servo_example.launch.py
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config/armold_urdf_simulated_config_pose_tracking.yaml
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config/pose_tracking_settings.yaml
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config/demo_rviz_config_my_robot.rviz
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config/simple_servo_config.rviz
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config/armold_urdf_simulated_config.yaml
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/library_path.sh
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/library_path.dsv
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/ament_index/resource_index/package_run_dependencies/moveit_servo_pkg
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/ament_index/resource_index/parent_prefix_path/moveit_servo_pkg
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/ament_prefix_path.sh
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/ament_prefix_path.dsv
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/path.sh
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/path.dsv
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/local_setup.bash
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/local_setup.sh
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/local_setup.zsh
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/local_setup.dsv
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/package.dsv
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/ament_index/resource_index/packages/moveit_servo_pkg
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/ament_index/resource_index/rclcpp_components/moveit_servo_pkg
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/export_moveit_servo_pkgExport.cmake
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/export_moveit_servo_pkgExport-release.cmake
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/moveit_servo_pkgConfig.cmake
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/moveit_servo_pkgConfig-version.cmake
+-- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/package.xml

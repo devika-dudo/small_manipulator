@@ -1,0 +1,1386 @@
+[0.000000] (-) TimerEvent: {}
+[0.000333] (gazebo_ros2_control) JobQueued: {'identifier': 'gazebo_ros2_control', 'dependencies': OrderedDict()}
+[0.000413] (moveit_servo_pkg) JobQueued: {'identifier': 'moveit_servo_pkg', 'dependencies': OrderedDict()}
+[0.000468] (ros2_control_demo_example_7) JobQueued: {'identifier': 'ros2_control_demo_example_7', 'dependencies': OrderedDict()}
+[0.000521] (serial) JobQueued: {'identifier': 'serial', 'dependencies': OrderedDict()}
+[0.000581] (armold_urdf) JobQueued: {'identifier': 'armold_urdf', 'dependencies': OrderedDict([('gazebo_ros2_control', '/home/devika/old_arm/install/gazebo_ros2_control')])}
+[0.000639] (armold_urdf_moveit_config) JobQueued: {'identifier': 'armold_urdf_moveit_config', 'dependencies': OrderedDict([('gazebo_ros2_control', '/home/devika/old_arm/install/gazebo_ros2_control'), ('armold_urdf', '/home/devika/old_arm/install/armold_urdf')])}
+[0.000699] (gazebo_ros2_control) JobStarted: {'identifier': 'gazebo_ros2_control'}
+[0.008772] (moveit_servo_pkg) JobStarted: {'identifier': 'moveit_servo_pkg'}
+[0.013476] (ros2_control_demo_example_7) JobStarted: {'identifier': 'ros2_control_demo_example_7'}
+[0.020710] (serial) JobStarted: {'identifier': 'serial'}
+[0.028709] (gazebo_ros2_control) JobProgress: {'identifier': 'gazebo_ros2_control', 'progress': 'cmake'}
+[0.029871] (gazebo_ros2_control) Command: {'cmd': ['/home/devika/.local/bin/cmake', '/home/devika/old_arm/src/gazebo_ros2_control', '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '-DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/gazebo_ros2_control'], 'cwd': '/home/devika/old_arm/build/gazebo_ros2_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/gazebo_ros2_control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[0.033666] (moveit_servo_pkg) JobProgress: {'identifier': 'moveit_servo_pkg', 'progress': 'cmake'}
+[0.034676] (moveit_servo_pkg) Command: {'cmd': ['/home/devika/.local/bin/cmake', '/home/devika/old_arm/src/moveit_servo_pkg', '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '-DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/moveit_servo_pkg'], 'cwd': '/home/devika/old_arm/build/moveit_servo_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/moveit_servo_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[0.037316] (ros2_control_demo_example_7) JobProgress: {'identifier': 'ros2_control_demo_example_7', 'progress': 'cmake'}
+[0.039181] (ros2_control_demo_example_7) Command: {'cmd': ['/home/devika/.local/bin/cmake', '/home/devika/old_arm/src/ros2_control_demo_example7', '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '-DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/ros2_control_demo_example_7'], 'cwd': '/home/devika/old_arm/build/ros2_control_demo_example_7', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/ros2_control_demo_example_7'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[0.045941] (serial) JobProgress: {'identifier': 'serial', 'progress': 'cmake'}
+[0.048350] (serial) Command: {'cmd': ['/home/devika/.local/bin/cmake', '/home/devika/old_arm/src/serial', '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '-DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/serial'], 'cwd': '/home/devika/old_arm/build/serial', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/serial'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[0.098799] (-) TimerEvent: {}
+[0.151271] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[0.151579] (gazebo_ros2_control) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.151717] (gazebo_ros2_control) StderrLine: {'line': b'  CMake.\n'}
+[0.151841] (gazebo_ros2_control) StderrLine: {'line': b'\n'}
+[0.151962] (gazebo_ros2_control) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.152117] (gazebo_ros2_control) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.152255] (gazebo_ros2_control) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.152373] (gazebo_ros2_control) StderrLine: {'line': b'\n'}
+[0.152491] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[0m\n'}
+[0.161705] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.165717] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.166573] (serial) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[0.166799] (serial) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.166943] (serial) StderrLine: {'line': b'  CMake.\n'}
+[0.167084] (serial) StderrLine: {'line': b'\n'}
+[0.167213] (serial) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.167332] (serial) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.167450] (serial) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.167567] (serial) StderrLine: {'line': b'\n'}
+[0.167685] (serial) StderrLine: {'line': b'\x1b[0m\n'}
+[0.169397] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found moveit_common: 2.5.9 (/opt/ros/humble/share/moveit_common/cmake)\n'}
+[0.169750] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.176558] (serial) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.198948] (-) TimerEvent: {}
+[0.299456] (-) TimerEvent: {}
+[0.399896] (-) TimerEvent: {}
+[0.484451] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found pluginlib: 5.1.0 (/opt/ros/humble/share/pluginlib/cmake)\n'}
+[0.488871] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found angles: 1.15.0 (/opt/ros/humble/share/angles/cmake)\n'}
+[0.491517] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found controller_manager: 2.50.0 (/opt/ros/humble/share/controller_manager/cmake)\n'}
+[0.500060] (-) TimerEvent: {}
+[0.513400] (serial) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[0.515413] (serial) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at tests/CMakeLists.txt:3 (find_package):\n'}
+[0.515874] (serial) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[0.516305] (serial) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[0.516599] (serial) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[0.516849] (serial) StderrLine: {'line': b'\n'}
+[0.517140] (serial) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[0.517403] (serial) StderrLine: {'line': b'\x1b[0m\n'}
+[0.530745] (serial) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[0.531996] (serial) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at /opt/ros/humble/src/gtest_vendor/CMakeLists.txt:2 (cmake_minimum_required):\n'}
+[0.532260] (serial) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.532392] (serial) StderrLine: {'line': b'  CMake.\n'}
+[0.532514] (serial) StderrLine: {'line': b'\n'}
+[0.532635] (serial) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.532756] (serial) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.532877] (serial) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.532999] (serial) StderrLine: {'line': b'\n'}
+[0.533158] (serial) StderrLine: {'line': b'\x1b[0m\n'}
+[0.546071] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found hardware_interface: 2.50.0 (/opt/ros/humble/share/hardware_interface/cmake)\n'}
+[0.563400] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.567884] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.578158] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.579619] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.584155] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.595089] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.596351] (gazebo_ros2_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.600191] (-) TimerEvent: {}
+[0.604361] (moveit_servo_pkg) StderrLine: {'line': b"\x1b[0mmoveit_servo_pkg: You did not request a specific build type: Choosing 'Release' for maximum performance\x1b[0m\n"}
+[0.604900] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[0.607644] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)\n'}
+[0.612780] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.619636] (gazebo_ros2_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.631925] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.640844] (serial) StdoutLine: {'line': b'-- Configuring done (0.5s)\n'}
+[0.664073] (serial) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[0.668527] (serial) StdoutLine: {'line': b'-- Build files have been written to: /home/devika/old_arm/build/serial\n'}
+[0.672557] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.673197] (serial) CommandEnded: {'returncode': 0}
+[0.674014] (serial) JobProgress: {'identifier': 'serial', 'progress': 'build'}
+[0.676696] (serial) Command: {'cmd': ['/home/devika/.local/bin/cmake', '--build', '/home/devika/old_arm/build/serial', '--', '-j8', '-l8'], 'cwd': '/home/devika/old_arm/build/serial', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/serial'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[0.678386] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.689646] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.700335] (-) TimerEvent: {}
+[0.707263] (moveit_servo_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.731316] (moveit_servo_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.800477] (-) TimerEvent: {}
+[0.820174] (serial) StdoutLine: {'line': b'[ 35%] \x1b[0mBuilt target gtest_main\x1b[0m\n'}
+[0.820435] (serial) StdoutLine: {'line': b'[ 42%] \x1b[0mBuilt target serial\x1b[0m\n'}
+[0.821080] (serial) StdoutLine: {'line': b'[ 57%] \x1b[0mBuilt target gtest\x1b[0m\n'}
+[0.842519] (serial) StdoutLine: {'line': b'[ 71%] \x1b[0mBuilt target serial_example\x1b[0m\n'}
+[0.845696] (serial) StdoutLine: {'line': b'[100%] \x1b[0mBuilt target serial-test\x1b[0m\n'}
+[0.845984] (serial) StdoutLine: {'line': b'[100%] \x1b[0mBuilt target serial-test-timer\x1b[0m\n'}
+[0.854763] (serial) CommandEnded: {'returncode': 0}
+[0.855845] (serial) JobProgress: {'identifier': 'serial', 'progress': 'install'}
+[0.900612] (-) TimerEvent: {}
+[0.961786] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.963959] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.968536] (serial) Command: {'cmd': ['/home/devika/.local/bin/cmake', '--install', '/home/devika/old_arm/build/serial'], 'cwd': '/home/devika/old_arm/build/serial', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/serial'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[0.979340] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.981842] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.986167] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found control_toolbox: 3.6.1 (/opt/ros/humble/share/control_toolbox/cmake)\n'}
+[1.000763] (-) TimerEvent: {}
+[1.001615] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.016672] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.021818] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.037279] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.047182] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.049342] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.050388] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.063912] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.069752] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.079123] (serial) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.079472] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/lib/libserial.a\n'}
+[1.080497] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/include/serial/serial.h\n'}
+[1.080801] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/include/serial/v8stdint.h\n'}
+[1.081053] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/environment/library_path.sh\n'}
+[1.081308] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/environment/library_path.dsv\n'}
+[1.081661] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/ament_index/resource_index/package_run_dependencies/serial\n'}
+[1.081946] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/ament_index/resource_index/parent_prefix_path/serial\n'}
+[1.082208] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/environment/ament_prefix_path.sh\n'}
+[1.082457] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/environment/ament_prefix_path.dsv\n'}
+[1.082716] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/environment/path.sh\n'}
+[1.082973] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/environment/path.dsv\n'}
+[1.083288] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/local_setup.bash\n'}
+[1.083539] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/local_setup.sh\n'}
+[1.083798] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/local_setup.zsh\n'}
+[1.084113] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/local_setup.dsv\n'}
+[1.084390] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/package.dsv\n'}
+[1.084738] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/ament_index/resource_index/packages/serial\n'}
+[1.085063] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.085285] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[1.085519] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.085705] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/cmake/serialConfig.cmake\n'}
+[1.085877] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/cmake/serialConfig-version.cmake\n'}
+[1.086178] (serial) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/serial/share/serial/package.xml\n'}
+[1.086883] (ros2_control_demo_example_7) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.088668] (serial) CommandEnded: {'returncode': 0}
+[1.101517] (-) TimerEvent: {}
+[1.109599] (gazebo_ros2_control) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.122618] (serial) JobEnded: {'identifier': 'serial', 'rc': 0}
+[1.192968] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found kdl_parser: 2.6.4 (/opt/ros/humble/share/kdl_parser/cmake)\n'}
+[1.195636] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[1.198095] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.201669] (-) TimerEvent: {}
+[1.202401] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found controller_interface: 2.50.0 (/opt/ros/humble/share/controller_interface/cmake)\n'}
+[1.212184] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found realtime_tools: 2.13.0 (/opt/ros/humble/share/realtime_tools/cmake)\n'}
+[1.251965] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Found ament_cmake_pytest: 1.3.11 (/opt/ros/humble/share/ament_cmake_pytest/cmake)\n'}
+[1.266582] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found control_toolbox: 3.6.1 (/opt/ros/humble/share/control_toolbox/cmake)\n'}
+[1.276111] (moveit_servo_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.298124] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/filters/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package):\n'}
+[1.298404] (gazebo_ros2_control) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.298588] (gazebo_ros2_control) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.298762] (gazebo_ros2_control) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.298935] (gazebo_ros2_control) StderrLine: {'line': b'\n'}
+[1.299158] (gazebo_ros2_control) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.299346] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/filters/cmake/filtersConfig.cmake:41 (include)\n'}
+[1.299498] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/control_toolbox/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.299653] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/control_toolbox/cmake/control_toolboxConfig.cmake:41 (include)\n'}
+[1.299784] (gazebo_ros2_control) StderrLine: {'line': b'  CMakeLists.txt:7 (find_package)\n'}
+[1.299914] (gazebo_ros2_control) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.300058] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[0m\n'}
+[1.301788] (-) TimerEvent: {}
+[1.316130] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found gazebo_dev: 3.9.0 (/opt/ros/humble/share/gazebo_dev/cmake)\n'}
+[1.327999] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at /usr/lib/x86_64-linux-gnu/cmake/simbody/SimbodyTargets.cmake:7 (cmake_policy):\n'}
+[1.328385] (gazebo_ros2_control) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[1.328589] (gazebo_ros2_control) StderrLine: {'line': b'  CMake.\n'}
+[1.328776] (gazebo_ros2_control) StderrLine: {'line': b'\n'}
+[1.328949] (gazebo_ros2_control) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[1.329185] (gazebo_ros2_control) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[1.329401] (gazebo_ros2_control) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[1.329684] (gazebo_ros2_control) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.329967] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/simbody/SimbodyConfig.cmake:105 (include)\n'}
+[1.330299] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:160 (find_package)\n'}
+[1.330562] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[1.330766] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[1.331127] (gazebo_ros2_control) StderrLine: {'line': b'  CMakeLists.txt:8 (find_package)\n'}
+[1.331441] (gazebo_ros2_control) StderrLine: {'line': b'\n'}
+[1.331713] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[0m\n'}
+[1.354421] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/dart/cmake/DARTFindBoost.cmake:20 (find_package):\n'}
+[1.354706] (gazebo_ros2_control) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.354837] (gazebo_ros2_control) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.354956] (gazebo_ros2_control) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.355092] (gazebo_ros2_control) StderrLine: {'line': b'\n'}
+[1.355224] (gazebo_ros2_control) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.355354] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/share/dart/cmake/dart_dartComponent.cmake:6 (include)\n'}
+[1.355473] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/share/dart/cmake/DARTConfig.cmake:73 (include)\n'}
+[1.355592] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/share/dart/cmake/DARTConfig.cmake:133 (dart_traverse_components)\n'}
+[1.355722] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/share/dart/cmake/DARTConfig.cmake:181 (dart_package_init)\n'}
+[1.355838] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:166 (find_package)\n'}
+[1.355964] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[1.356129] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[1.356261] (gazebo_ros2_control) StderrLine: {'line': b'  CMakeLists.txt:8 (find_package)\n'}
+[1.356381] (gazebo_ros2_control) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.356521] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[0m\n'}
+[1.367802] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart\n'}
+[1.387589] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:197 (find_package):\n'}
+[1.387801] (gazebo_ros2_control) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.387902] (gazebo_ros2_control) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.388044] (gazebo_ros2_control) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.388229] (gazebo_ros2_control) StderrLine: {'line': b'\n'}
+[1.388390] (gazebo_ros2_control) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.388534] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[1.388696] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[1.388851] (gazebo_ros2_control) StderrLine: {'line': b'  CMakeLists.txt:8 (find_package)\n'}
+[1.389005] (gazebo_ros2_control) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.389194] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[0m\n'}
+[1.401919] (-) TimerEvent: {}
+[1.426511] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4")\n'}
+[1.429231] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.432773] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/filters/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package):\n'}
+[1.433080] (moveit_servo_pkg) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.433254] (moveit_servo_pkg) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.433413] (moveit_servo_pkg) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.433570] (moveit_servo_pkg) StderrLine: {'line': b'\n'}
+[1.433725] (moveit_servo_pkg) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.433884] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/filters/cmake/filtersConfig.cmake:41 (include)\n'}
+[1.434046] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/control_toolbox/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.434196] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/control_toolbox/cmake/control_toolboxConfig.cmake:41 (include)\n'}
+[1.434314] (moveit_servo_pkg) StderrLine: {'line': b'  CMakeLists.txt:54 (find_package)\n'}
+[1.434415] (moveit_servo_pkg) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.434515] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[0m\n'}
+[1.436080] (gazebo_ros2_control) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[1.438429] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[1.450872] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[1.451258] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[1.451635] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/OGRE/cmake/modules/FindOGRE.cmake:309 (find_package):\n'}
+[1.451780] (gazebo_ros2_control) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.451883] (gazebo_ros2_control) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.451979] (gazebo_ros2_control) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.452107] (gazebo_ros2_control) StderrLine: {'line': b'\n'}
+[1.452204] (gazebo_ros2_control) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.452296] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:213 (find_package)\n'}
+[1.452388] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[1.452480] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[1.452571] (gazebo_ros2_control) StderrLine: {'line': b'  CMakeLists.txt:8 (find_package)\n'}
+[1.452677] (gazebo_ros2_control) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.452855] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[0m\n'}
+[1.459309] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/OGRE/cmake/modules/FindOGRE.cmake:318 (find_package):\n'}
+[1.459595] (gazebo_ros2_control) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.459760] (gazebo_ros2_control) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.459918] (gazebo_ros2_control) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.460083] (gazebo_ros2_control) StderrLine: {'line': b'\n'}
+[1.460255] (gazebo_ros2_control) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.460379] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:213 (find_package)\n'}
+[1.460506] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[1.460631] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[1.460759] (gazebo_ros2_control) StderrLine: {'line': b'  CMakeLists.txt:8 (find_package)\n'}
+[1.460878] (gazebo_ros2_control) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.460998] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[0m\n'}
+[1.466420] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[1.466669] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[1.466772] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[1.466907] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[1.467064] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[1.467192] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[1.467279] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[1.467387] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[1.467604] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[1.467732] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[1.467853] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[1.467978] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[1.479074] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)\n'}
+[1.479498] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/moveit_core/cmake/ConfigExtras.cmake:3 (find_package):\n'}
+[1.479679] (moveit_servo_pkg) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.479839] (moveit_servo_pkg) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.479980] (moveit_servo_pkg) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.480175] (moveit_servo_pkg) StderrLine: {'line': b'\n'}
+[1.480340] (moveit_servo_pkg) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.480498] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)\n'}
+[1.480665] (moveit_servo_pkg) StderrLine: {'line': b'  CMakeLists.txt:54 (find_package)\n'}
+[1.480797] (moveit_servo_pkg) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.480936] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[0m\n'}
+[1.501746] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread\n'}
+[1.502005] (-) TimerEvent: {}
+[1.555602] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/geometric_shapes/cmake/ConfigExtras.cmake:31 (find_package):\n'}
+[1.555846] (moveit_servo_pkg) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.555999] (moveit_servo_pkg) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.556227] (moveit_servo_pkg) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.556421] (moveit_servo_pkg) StderrLine: {'line': b'\n'}
+[1.556570] (moveit_servo_pkg) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.556667] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/geometric_shapes/cmake/geometric_shapesConfig.cmake:41 (include)\n'}
+[1.556761] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/moveit_core/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)\n'}
+[1.556906] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)\n'}
+[1.557074] (moveit_servo_pkg) StderrLine: {'line': b'  CMakeLists.txt:54 (find_package)\n'}
+[1.557203] (moveit_servo_pkg) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.557295] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[0m\n'}
+[1.560968] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem\n'}
+[1.602145] (-) TimerEvent: {}
+[1.628278] (moveit_servo_pkg) StdoutLine: {'line': b'-- library: /usr/lib/x86_64-linux-gnu/libcurl.so\n'}
+[1.702261] (-) TimerEvent: {}
+[1.705338] (moveit_servo_pkg) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.802405] (-) TimerEvent: {}
+[1.902782] (-) TimerEvent: {}
+[1.914612] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[1.915249] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[1.916135] (gazebo_ros2_control) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[1.953876] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3")\n'}
+[1.976123] (gazebo_ros2_control) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[1.986858] (gazebo_ros2_control) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[1.993568] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found moveit_ros_planning: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning/cmake)\n'}
+[1.993954] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/moveit_ros_planning/cmake/ConfigExtras.cmake:3 (find_package):\n'}
+[1.994148] (moveit_servo_pkg) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.994285] (moveit_servo_pkg) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.994411] (moveit_servo_pkg) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.994552] (moveit_servo_pkg) StderrLine: {'line': b'\n'}
+[1.994676] (moveit_servo_pkg) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.994800] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/moveit_ros_planning/cmake/moveit_ros_planningConfig.cmake:41 (include)\n'}
+[1.994924] (moveit_servo_pkg) StderrLine: {'line': b'  CMakeLists.txt:54 (find_package)\n'}
+[1.995060] (moveit_servo_pkg) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.995201] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[0m\n'}
+[2.001850] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono\n'}
+[2.002879] (-) TimerEvent: {}
+[2.023450] (gazebo_ros2_control) StdoutLine: {'line': b'--   Found libzmq, version 4.3.4\n'}
+[2.047429] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found std_srvs: 4.8.0 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[2.103014] (-) TimerEvent: {}
+[2.148599] (gazebo_ros2_control) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[2.165502] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[2.166558] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[2.167464] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found ros_testing: 0.4.0 (/opt/ros/humble/share/ros_testing/cmake)\n'}
+[2.167880] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found launch_testing_ament_cmake: 1.0.8 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)\n'}
+[2.168472] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.169179] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):\n'}
+[2.169503] (moveit_servo_pkg) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[2.169741] (moveit_servo_pkg) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[2.169936] (moveit_servo_pkg) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[2.170194] (moveit_servo_pkg) StderrLine: {'line': b'\n'}
+[2.170397] (moveit_servo_pkg) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[2.170586] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmake-extras.cmake:18 (find_package)\n'}
+[2.170779] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmakeConfig.cmake:41 (include)\n'}
+[2.170971] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/ros_testing/cmake/ros_testing-extras.cmake:15 (find_package)\n'}
+[2.171257] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/ros_testing/cmake/ros_testingConfig.cmake:41 (include)\n'}
+[2.171505] (moveit_servo_pkg) StderrLine: {'line': b'  CMakeLists.txt:188 (find_package)\n'}
+[2.171753] (moveit_servo_pkg) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[2.172004] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[0m\n'}
+[2.189229] (gazebo_ros2_control) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[2.197282] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):\n'}
+[2.197678] (moveit_servo_pkg) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[2.197883] (moveit_servo_pkg) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[2.198086] (moveit_servo_pkg) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[2.198289] (moveit_servo_pkg) StderrLine: {'line': b'\n'}
+[2.198457] (moveit_servo_pkg) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[2.198651] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmake-extras.cmake:18 (find_package)\n'}
+[2.198829] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmakeConfig.cmake:41 (include)\n'}
+[2.199082] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/ros_testing/cmake/ros_testing-extras.cmake:15 (find_package)\n'}
+[2.199353] (moveit_servo_pkg) StderrLine: {'line': b'  /opt/ros/humble/share/ros_testing/cmake/ros_testingConfig.cmake:41 (include)\n'}
+[2.199560] (moveit_servo_pkg) StderrLine: {'line': b'  CMakeLists.txt:188 (find_package)\n'}
+[2.199751] (moveit_servo_pkg) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[2.199936] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[0m\n'}
+[2.200274] (moveit_servo_pkg) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.200520] (moveit_servo_pkg) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.200732] (moveit_servo_pkg) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[2.202302] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:189 (find_package):\n'}
+[2.202692] (moveit_servo_pkg) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[2.202958] (moveit_servo_pkg) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[2.203258] (-) TimerEvent: {}
+[2.203583] (moveit_servo_pkg) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[2.203833] (moveit_servo_pkg) StderrLine: {'line': b'\n'}
+[2.204067] (moveit_servo_pkg) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[2.204339] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[0m\n'}
+[2.208210] (moveit_servo_pkg) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem\n'}
+[2.287721] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.288145] (gazebo_ros2_control) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[2.297079] (moveit_servo_pkg) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[2.300228] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at /opt/ros/humble/src/gtest_vendor/CMakeLists.txt:2 (cmake_minimum_required):\n'}
+[2.300515] (moveit_servo_pkg) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[2.300703] (moveit_servo_pkg) StderrLine: {'line': b'  CMake.\n'}
+[2.300882] (moveit_servo_pkg) StderrLine: {'line': b'\n'}
+[2.301092] (moveit_servo_pkg) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[2.301294] (moveit_servo_pkg) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[2.301472] (moveit_servo_pkg) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[2.301645] (moveit_servo_pkg) StderrLine: {'line': b'\n'}
+[2.301817] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[0m\n'}
+[2.303378] (-) TimerEvent: {}
+[2.334013] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.349170] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.349976] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[2.350349] (gazebo_ros2_control) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[2.350666] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[2.350816] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[2.353334] (moveit_servo_pkg) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.356483] (moveit_servo_pkg) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/devika/old_arm/src/moveit_servo_pkg/include\n'}
+[2.356709] (moveit_servo_pkg) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.357968] (moveit_servo_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.358995] (moveit_servo_pkg) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[2.360025] (moveit_servo_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.361819] (moveit_servo_pkg) StdoutLine: {'line': b'-- Configuring done (2.2s)\n'}
+[2.374503] (gazebo_ros2_control) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[2.375310] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[2.375758] (gazebo_ros2_control) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[2.376461] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.378345] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[2.378659] (gazebo_ros2_control) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[2.403534] (-) TimerEvent: {}
+[2.457228] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at /usr/lib/x86_64-linux-gnu/cmake/jsoncpp/jsoncppConfig.cmake:2 (cmake_policy):\n'}
+[2.457508] (gazebo_ros2_control) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[2.457628] (gazebo_ros2_control) StderrLine: {'line': b'  CMake.\n'}
+[2.457723] (gazebo_ros2_control) StderrLine: {'line': b'\n'}
+[2.457819] (gazebo_ros2_control) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[2.457931] (gazebo_ros2_control) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[2.458017] (gazebo_ros2_control) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[2.458186] (gazebo_ros2_control) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[2.458306] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/share/cmake/ignition-cmake2/cmake2/FindJSONCPP.cmake:34 (find_package)\n'}
+[2.458446] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/ignition-fuel_tools4/ignition-fuel_tools4-config.cmake:94 (find_package)\n'}
+[2.458566] (gazebo_ros2_control) StderrLine: {'line': b'  /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:251 (find_package)\n'}
+[2.458687] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)\n'}
+[2.458802] (gazebo_ros2_control) StderrLine: {'line': b'  /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)\n'}
+[2.458923] (gazebo_ros2_control) StderrLine: {'line': b'  CMakeLists.txt:8 (find_package)\n'}
+[2.459071] (gazebo_ros2_control) StderrLine: {'line': b'\n'}
+[2.459181] (gazebo_ros2_control) StderrLine: {'line': b'\x1b[0m\n'}
+[2.471573] (gazebo_ros2_control) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[2.503682] (-) TimerEvent: {}
+[2.508688] (gazebo_ros2_control) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[2.603825] (-) TimerEvent: {}
+[2.604259] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found JSONCPP: TRUE\n'}
+[2.615879] (gazebo_ros2_control) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[2.656090] (gazebo_ros2_control) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[2.703958] (-) TimerEvent: {}
+[2.739382] (moveit_servo_pkg) StdoutLine: {'line': b'-- Generating done (0.4s)\n'}
+[2.761666] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found ZIP: TRUE\n'}
+[2.763299] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[2.764744] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[2.766191] (gazebo_ros2_control) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[2.788585] (gazebo_ros2_control) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[2.789958] (gazebo_ros2_control) StdoutLine: {'line': b"-- Checking for module 'tbb'\n"}
+[2.804100] (-) TimerEvent: {}
+[2.812820] (moveit_servo_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/devika/old_arm/build/moveit_servo_pkg\n'}
+[2.831073] (gazebo_ros2_control) StdoutLine: {'line': b'--   Found tbb, version 2021.5.0\n'}
+[2.842397] (moveit_servo_pkg) CommandEnded: {'returncode': 0}
+[2.843495] (moveit_servo_pkg) JobProgress: {'identifier': 'moveit_servo_pkg', 'progress': 'build'}
+[2.845402] (moveit_servo_pkg) Command: {'cmd': ['/home/devika/.local/bin/cmake', '--build', '/home/devika/old_arm/build/moveit_servo_pkg', '--', '-j8', '-l8'], 'cwd': '/home/devika/old_arm/build/moveit_servo_pkg', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/moveit_servo_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[2.904236] (-) TimerEvent: {}
+[2.919736] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[2.938667] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found yaml_cpp_vendor: 8.0.2 (/opt/ros/humble/share/yaml_cpp_vendor/cmake)\n'}
+[2.997460] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[3.003320] (gazebo_ros2_control) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[3.004414] (-) TimerEvent: {}
+[3.014462] (moveit_servo_pkg) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[3.014878] (moveit_servo_pkg) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib_parameters.dir/src/servo_parameters.cpp.o\x1b[0m\n'}
+[3.015068] (moveit_servo_pkg) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[3.015214] (moveit_servo_pkg) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib_parameters.dir/src/parameter_descriptor_builder.cpp.o\x1b[0m\n'}
+[3.016969] (moveit_servo_pkg) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding CXX object CMakeFiles/fake_command_publisher.dir/test/publish_fake_jog_commands.cpp.o\x1b[0m\n'}
+[3.023161] (moveit_servo_pkg) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/servo_controller_input.dir/src/teleop_demo/joystick_servo_example.cpp.o\x1b[0m\n'}
+[3.104552] (-) TimerEvent: {}
+[3.192896] (gazebo_ros2_control) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[3.199653] (gazebo_ros2_control) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[3.199930] (gazebo_ros2_control) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/devika/old_arm/src/gazebo_ros2_control/include\n'}
+[3.200117] (gazebo_ros2_control) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[3.202909] (gazebo_ros2_control) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[3.203210] (gazebo_ros2_control) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[3.204699] (-) TimerEvent: {}
+[3.207874] (gazebo_ros2_control) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[3.210825] (gazebo_ros2_control) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[3.211113] (gazebo_ros2_control) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[3.212606] (gazebo_ros2_control) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[3.217424] (gazebo_ros2_control) StdoutLine: {'line': b'-- Configuring done (3.1s)\n'}
+[3.304846] (-) TimerEvent: {}
+[3.405329] (-) TimerEvent: {}
+[3.505831] (-) TimerEvent: {}
+[3.606424] (-) TimerEvent: {}
+[3.707143] (-) TimerEvent: {}
+[3.708260] (gazebo_ros2_control) StdoutLine: {'line': b'-- Generating done (0.5s)\n'}
+[3.721571] (gazebo_ros2_control) StdoutLine: {'line': b'-- Build files have been written to: /home/devika/old_arm/build/gazebo_ros2_control\n'}
+[3.747445] (gazebo_ros2_control) CommandEnded: {'returncode': 0}
+[3.748696] (gazebo_ros2_control) JobProgress: {'identifier': 'gazebo_ros2_control', 'progress': 'build'}
+[3.749398] (gazebo_ros2_control) Command: {'cmd': ['/home/devika/.local/bin/cmake', '--build', '/home/devika/old_arm/build/gazebo_ros2_control', '--', '-j8', '-l8'], 'cwd': '/home/devika/old_arm/build/gazebo_ros2_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/gazebo_ros2_control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[3.810142] (-) TimerEvent: {}
+[3.910623] (-) TimerEvent: {}
+[4.001601] (gazebo_ros2_control) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/gazebo_ros2_control.dir/src/gazebo_ros2_control_plugin.cpp.o\x1b[0m\n'}
+[4.009299] (gazebo_ros2_control) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/gazebo_hardware_plugins.dir/src/gazebo_system.cpp.o\x1b[0m\n'}
+[4.011001] (-) TimerEvent: {}
+[4.111617] (-) TimerEvent: {}
+[4.213347] (-) TimerEvent: {}
+[4.314098] (-) TimerEvent: {}
+[4.417567] (-) TimerEvent: {}
+[4.518119] (-) TimerEvent: {}
+[4.618618] (-) TimerEvent: {}
+[4.625201] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Configuring done (4.5s)\n'}
+[4.718779] (-) TimerEvent: {}
+[4.780929] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Generating done (0.2s)\n'}
+[4.795477] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Build files have been written to: /home/devika/old_arm/build/ros2_control_demo_example_7\n'}
+[4.822181] (-) TimerEvent: {}
+[4.830788] (ros2_control_demo_example_7) CommandEnded: {'returncode': 0}
+[4.832371] (ros2_control_demo_example_7) JobProgress: {'identifier': 'ros2_control_demo_example_7', 'progress': 'build'}
+[4.834127] (ros2_control_demo_example_7) Command: {'cmd': ['/home/devika/.local/bin/cmake', '--build', '/home/devika/old_arm/build/ros2_control_demo_example_7', '--', '-j8', '-l8'], 'cwd': '/home/devika/old_arm/build/ros2_control_demo_example_7', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/ros2_control_demo_example_7'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[4.923798] (-) TimerEvent: {}
+[4.976865] (moveit_servo_pkg) StdoutLine: {'line': b'[ 18%] \x1b[1m\x1b[32mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[5.023962] (-) TimerEvent: {}
+[5.075321] (moveit_servo_pkg) StdoutLine: {'line': b'[ 18%] \x1b[0mBuilt target gtest_main\x1b[0m\n'}
+[5.124142] (-) TimerEvent: {}
+[5.224566] (-) TimerEvent: {}
+[5.281329] (ros2_control_demo_example_7) StdoutLine: {'line': b'[ 40%] \x1b[0mBuilt target send_trajectory\x1b[0m\n'}
+[5.287281] (ros2_control_demo_example_7) StdoutLine: {'line': b'[100%] \x1b[0mBuilt target ros2_control_demo_example_7\x1b[0m\n'}
+[5.298730] (ros2_control_demo_example_7) CommandEnded: {'returncode': 0}
+[5.299838] (ros2_control_demo_example_7) JobProgress: {'identifier': 'ros2_control_demo_example_7', 'progress': 'install'}
+[5.301429] (ros2_control_demo_example_7) Command: {'cmd': ['/home/devika/.local/bin/cmake', '--install', '/home/devika/old_arm/build/ros2_control_demo_example_7'], 'cwd': '/home/devika/old_arm/build/ros2_control_demo_example_7', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/ros2_control_demo_example_7'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[5.324735] (-) TimerEvent: {}
+[5.424841] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.425294] (-) TimerEvent: {}
+[5.425508] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/ros2_control_demo_example_7.xml\n'}
+[5.425700] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/ros2_control_demo_example_7.xml\n'}
+[5.425847] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/include/ros2_control_demo_example_7\n'}
+[5.426830] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/include/ros2_control_demo_example_7/ros2_control_demo_example_7\n'}
+[5.427235] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/include/ros2_control_demo_example_7/ros2_control_demo_example_7/joint.hpp\n'}
+[5.427471] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/include/ros2_control_demo_example_7/ros2_control_demo_example_7/r6bot_hardware.hpp\n'}
+[5.427685] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/include/ros2_control_demo_example_7/ros2_control_demo_example_7/arduino_comms.hpp\n'}
+[5.427896] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch\n'}
+[5.428129] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch/view_r6bot.launch.py\n'}
+[5.428339] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/urdf\n'}
+[5.428566] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/urdf/armold_urdf.urdf\n'}
+[5.428728] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch\n'}
+[5.428919] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch/r6bot_controller.launch.py\n'}
+[5.429182] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch/send_trajectory.launch.py\n'}
+[5.429404] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/config\n'}
+[5.429644] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/config/my_controllers.yaml\n'}
+[5.429831] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/config/r6bot_controller.yaml\n'}
+[5.430316] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/lib/ros2_control_demo_example_7/send_trajectory\n'}
+[5.430528] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/lib/libros2_control_demo_example_7.so\n'}
+[5.430836] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/library_path.sh\n'}
+[5.431106] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/library_path.dsv\n'}
+[5.431292] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ament_index/resource_index/package_run_dependencies/ros2_control_demo_example_7\n'}
+[5.431611] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ament_index/resource_index/parent_prefix_path/ros2_control_demo_example_7\n'}
+[5.431838] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/ament_prefix_path.sh\n'}
+[5.432002] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/ament_prefix_path.dsv\n'}
+[5.432236] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/path.sh\n'}
+[5.432397] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/path.dsv\n'}
+[5.432549] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.bash\n'}
+[5.432691] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.sh\n'}
+[5.432854] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.zsh\n'}
+[5.432983] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.dsv\n'}
+[5.433558] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.dsv\n'}
+[5.433938] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ament_index/resource_index/packages/ros2_control_demo_example_7\n'}
+[5.434336] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/ros2_control_demo_example_7\n'}
+[5.434559] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ament_index/resource_index/controller_interface__pluginlib__plugin/ros2_control_demo_example_7\n'}
+[5.434760] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/export_ros2_control_demo_example_7Export.cmake\n'}
+[5.434900] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/export_ros2_control_demo_example_7Export-noconfig.cmake\n'}
+[5.435163] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[5.438215] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[5.438595] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ros2_control_demo_example_7Config.cmake\n'}
+[5.438775] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ros2_control_demo_example_7Config-version.cmake\n'}
+[5.438928] (ros2_control_demo_example_7) StdoutLine: {'line': b'-- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.xml\n'}
+[5.439110] (ros2_control_demo_example_7) CommandEnded: {'returncode': 0}
+[5.469144] (ros2_control_demo_example_7) JobEnded: {'identifier': 'ros2_control_demo_example_7', 'rc': 0}
+[5.525469] (-) TimerEvent: {}
+[5.625997] (-) TimerEvent: {}
+[5.726611] (-) TimerEvent: {}
+[5.827072] (-) TimerEvent: {}
+[5.927517] (-) TimerEvent: {}
+[6.027985] (-) TimerEvent: {}
+[6.128485] (-) TimerEvent: {}
+[6.228951] (-) TimerEvent: {}
+[6.329402] (-) TimerEvent: {}
+[6.429871] (-) TimerEvent: {}
+[6.530367] (-) TimerEvent: {}
+[6.630824] (-) TimerEvent: {}
+[6.731347] (-) TimerEvent: {}
+[6.831967] (-) TimerEvent: {}
+[6.932483] (-) TimerEvent: {}
+[7.032943] (-) TimerEvent: {}
+[7.133457] (-) TimerEvent: {}
+[7.233914] (-) TimerEvent: {}
+[7.334381] (-) TimerEvent: {}
+[7.434847] (-) TimerEvent: {}
+[7.535332] (-) TimerEvent: {}
+[7.635806] (-) TimerEvent: {}
+[7.736317] (-) TimerEvent: {}
+[7.836828] (-) TimerEvent: {}
+[7.937346] (-) TimerEvent: {}
+[8.037824] (-) TimerEvent: {}
+[8.138381] (-) TimerEvent: {}
+[8.239018] (-) TimerEvent: {}
+[8.339523] (-) TimerEvent: {}
+[8.440060] (-) TimerEvent: {}
+[8.540529] (-) TimerEvent: {}
+[8.641184] (-) TimerEvent: {}
+[8.741658] (-) TimerEvent: {}
+[8.842388] (-) TimerEvent: {}
+[8.942898] (-) TimerEvent: {}
+[9.043481] (-) TimerEvent: {}
+[9.144108] (-) TimerEvent: {}
+[9.244707] (-) TimerEvent: {}
+[9.345141] (-) TimerEvent: {}
+[9.445659] (-) TimerEvent: {}
+[9.546143] (-) TimerEvent: {}
+[9.646617] (-) TimerEvent: {}
+[9.747103] (-) TimerEvent: {}
+[9.847565] (-) TimerEvent: {}
+[9.951193] (-) TimerEvent: {}
+[10.051725] (-) TimerEvent: {}
+[10.152274] (-) TimerEvent: {}
+[10.252735] (-) TimerEvent: {}
+[10.354976] (-) TimerEvent: {}
+[10.455514] (-) TimerEvent: {}
+[10.556013] (-) TimerEvent: {}
+[10.656539] (-) TimerEvent: {}
+[10.757108] (-) TimerEvent: {}
+[10.857621] (-) TimerEvent: {}
+[10.958156] (-) TimerEvent: {}
+[11.058629] (-) TimerEvent: {}
+[11.159162] (-) TimerEvent: {}
+[11.259657] (-) TimerEvent: {}
+[11.360160] (-) TimerEvent: {}
+[11.460658] (-) TimerEvent: {}
+[11.561183] (-) TimerEvent: {}
+[11.661779] (-) TimerEvent: {}
+[11.762304] (-) TimerEvent: {}
+[11.862881] (-) TimerEvent: {}
+[11.963516] (-) TimerEvent: {}
+[12.064222] (-) TimerEvent: {}
+[12.164711] (-) TimerEvent: {}
+[12.265765] (-) TimerEvent: {}
+[12.366945] (-) TimerEvent: {}
+[12.467543] (-) TimerEvent: {}
+[12.568091] (-) TimerEvent: {}
+[12.668576] (-) TimerEvent: {}
+[12.769131] (-) TimerEvent: {}
+[12.869644] (-) TimerEvent: {}
+[12.970167] (-) TimerEvent: {}
+[13.070662] (-) TimerEvent: {}
+[13.114758] (moveit_servo_pkg) StdoutLine: {'line': b'[ 21%] \x1b[1m\x1b[32mLinking CXX executable fake_command_publisher\x1b[0m\n'}
+[13.170829] (-) TimerEvent: {}
+[13.271316] (-) TimerEvent: {}
+[13.371919] (-) TimerEvent: {}
+[13.472627] (-) TimerEvent: {}
+[13.513823] (moveit_servo_pkg) StdoutLine: {'line': b'[ 21%] \x1b[0mBuilt target fake_command_publisher\x1b[0m\n'}
+[13.572797] (-) TimerEvent: {}
+[13.673319] (-) TimerEvent: {}
+[13.773779] (-) TimerEvent: {}
+[13.874282] (-) TimerEvent: {}
+[13.974762] (-) TimerEvent: {}
+[14.075252] (-) TimerEvent: {}
+[14.175677] (-) TimerEvent: {}
+[14.276167] (-) TimerEvent: {}
+[14.376658] (-) TimerEvent: {}
+[14.477145] (-) TimerEvent: {}
+[14.577885] (-) TimerEvent: {}
+[14.678599] (-) TimerEvent: {}
+[14.779109] (-) TimerEvent: {}
+[14.879577] (-) TimerEvent: {}
+[14.980159] (-) TimerEvent: {}
+[15.080627] (-) TimerEvent: {}
+[15.181150] (-) TimerEvent: {}
+[15.281611] (-) TimerEvent: {}
+[15.382125] (-) TimerEvent: {}
+[15.482594] (-) TimerEvent: {}
+[15.583096] (-) TimerEvent: {}
+[15.683567] (-) TimerEvent: {}
+[15.784118] (-) TimerEvent: {}
+[15.884801] (-) TimerEvent: {}
+[15.985280] (-) TimerEvent: {}
+[16.085787] (-) TimerEvent: {}
+[16.186332] (-) TimerEvent: {}
+[16.286903] (-) TimerEvent: {}
+[16.387395] (-) TimerEvent: {}
+[16.487841] (-) TimerEvent: {}
+[16.588361] (-) TimerEvent: {}
+[16.632233] (moveit_servo_pkg) StdoutLine: {'line': b'[ 24%] \x1b[1m\x1b[32mLinking CXX static library libgtest.a\x1b[0m\n'}
+[16.688524] (-) TimerEvent: {}
+[16.789010] (-) TimerEvent: {}
+[16.806658] (moveit_servo_pkg) StdoutLine: {'line': b'[ 24%] \x1b[0mBuilt target gtest\x1b[0m\n'}
+[16.889179] (-) TimerEvent: {}
+[16.989656] (-) TimerEvent: {}
+[17.090142] (-) TimerEvent: {}
+[17.190607] (-) TimerEvent: {}
+[17.291091] (-) TimerEvent: {}
+[17.391561] (-) TimerEvent: {}
+[17.492015] (-) TimerEvent: {}
+[17.592512] (-) TimerEvent: {}
+[17.692987] (-) TimerEvent: {}
+[17.793455] (-) TimerEvent: {}
+[17.893896] (-) TimerEvent: {}
+[17.994357] (-) TimerEvent: {}
+[18.094810] (-) TimerEvent: {}
+[18.195351] (-) TimerEvent: {}
+[18.295958] (-) TimerEvent: {}
+[18.396523] (-) TimerEvent: {}
+[18.497059] (-) TimerEvent: {}
+[18.597548] (-) TimerEvent: {}
+[18.698045] (-) TimerEvent: {}
+[18.798545] (-) TimerEvent: {}
+[18.899054] (-) TimerEvent: {}
+[18.999504] (-) TimerEvent: {}
+[19.100083] (-) TimerEvent: {}
+[19.200796] (-) TimerEvent: {}
+[19.301420] (-) TimerEvent: {}
+[19.401920] (-) TimerEvent: {}
+[19.502424] (-) TimerEvent: {}
+[19.602899] (-) TimerEvent: {}
+[19.703410] (-) TimerEvent: {}
+[19.803880] (-) TimerEvent: {}
+[19.904503] (-) TimerEvent: {}
+[20.005198] (-) TimerEvent: {}
+[20.105825] (-) TimerEvent: {}
+[20.206491] (-) TimerEvent: {}
+[20.306950] (-) TimerEvent: {}
+[20.436277] (-) TimerEvent: {}
+[20.536718] (-) TimerEvent: {}
+[20.637270] (-) TimerEvent: {}
+[20.737719] (-) TimerEvent: {}
+[20.838092] (-) TimerEvent: {}
+[20.938559] (-) TimerEvent: {}
+[21.039077] (-) TimerEvent: {}
+[21.139562] (-) TimerEvent: {}
+[21.240087] (-) TimerEvent: {}
+[21.340566] (-) TimerEvent: {}
+[21.441080] (-) TimerEvent: {}
+[21.541538] (-) TimerEvent: {}
+[21.641981] (-) TimerEvent: {}
+[21.742455] (-) TimerEvent: {}
+[21.842915] (-) TimerEvent: {}
+[21.943416] (-) TimerEvent: {}
+[22.043949] (-) TimerEvent: {}
+[22.144570] (-) TimerEvent: {}
+[22.245158] (-) TimerEvent: {}
+[22.345637] (-) TimerEvent: {}
+[22.446192] (-) TimerEvent: {}
+[22.546727] (-) TimerEvent: {}
+[22.647197] (-) TimerEvent: {}
+[22.747674] (-) TimerEvent: {}
+[22.848153] (-) TimerEvent: {}
+[22.948634] (-) TimerEvent: {}
+[23.049094] (-) TimerEvent: {}
+[23.149563] (-) TimerEvent: {}
+[23.250069] (-) TimerEvent: {}
+[23.350533] (-) TimerEvent: {}
+[23.450981] (-) TimerEvent: {}
+[23.474521] (moveit_servo_pkg) StdoutLine: {'line': b'[ 27%] \x1b[1m\x1b[32mLinking CXX shared library libmoveit_servo_lib_parameters.so\x1b[0m\n'}
+[23.551138] (-) TimerEvent: {}
+[23.651588] (-) TimerEvent: {}
+[23.752111] (-) TimerEvent: {}
+[23.852571] (-) TimerEvent: {}
+[23.953080] (-) TimerEvent: {}
+[24.053580] (-) TimerEvent: {}
+[24.154109] (-) TimerEvent: {}
+[24.254618] (-) TimerEvent: {}
+[24.355227] (-) TimerEvent: {}
+[24.455816] (-) TimerEvent: {}
+[24.556267] (-) TimerEvent: {}
+[24.559499] (moveit_servo_pkg) StdoutLine: {'line': b'[ 29%] \x1b[1m\x1b[32mLinking CXX shared library libservo_controller_input.so\x1b[0m\n'}
+[24.656445] (-) TimerEvent: {}
+[24.692535] (moveit_servo_pkg) StdoutLine: {'line': b'[ 29%] \x1b[0mBuilt target moveit_servo_lib_parameters\x1b[0m\n'}
+[24.722343] (moveit_servo_pkg) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/test_servo_integration.dir/test/test_servo_interface.cpp.o\x1b[0m\n'}
+[24.722719] (moveit_servo_pkg) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/collision_check.cpp.o\x1b[0m\n'}
+[24.726651] (moveit_servo_pkg) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/enforce_limits.cpp.o\x1b[0m\n'}
+[24.727254] (moveit_servo_pkg) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/servo.cpp.o\x1b[0m\n'}
+[24.727752] (moveit_servo_pkg) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/utilities.cpp.o\x1b[0m\n'}
+[24.728163] (moveit_servo_pkg) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/servo_calcs.cpp.o\x1b[0m\n'}
+[24.728735] (moveit_servo_pkg) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/test_servo_collision.dir/test/test_servo_collision.cpp.o\x1b[0m\n'}
+[24.756624] (-) TimerEvent: {}
+[24.859142] (-) TimerEvent: {}
+[24.959555] (-) TimerEvent: {}
+[25.059977] (-) TimerEvent: {}
+[25.160539] (-) TimerEvent: {}
+[25.266853] (-) TimerEvent: {}
+[25.367696] (-) TimerEvent: {}
+[25.468378] (-) TimerEvent: {}
+[25.571162] (-) TimerEvent: {}
+[25.671658] (-) TimerEvent: {}
+[25.754483] (moveit_servo_pkg) StdoutLine: {'line': b'[ 48%] \x1b[0mBuilt target servo_controller_input\x1b[0m\n'}
+[25.771780] (-) TimerEvent: {}
+[25.872213] (-) TimerEvent: {}
+[25.973227] (-) TimerEvent: {}
+[26.077219] (-) TimerEvent: {}
+[26.177661] (-) TimerEvent: {}
+[26.278134] (-) TimerEvent: {}
+[26.378577] (-) TimerEvent: {}
+[26.481157] (-) TimerEvent: {}
+[26.581626] (-) TimerEvent: {}
+[26.682112] (-) TimerEvent: {}
+[26.782590] (-) TimerEvent: {}
+[26.883171] (-) TimerEvent: {}
+[26.985981] (-) TimerEvent: {}
+[27.088127] (-) TimerEvent: {}
+[27.188559] (-) TimerEvent: {}
+[27.289065] (-) TimerEvent: {}
+[27.389539] (-) TimerEvent: {}
+[27.489991] (-) TimerEvent: {}
+[27.591376] (-) TimerEvent: {}
+[27.691858] (-) TimerEvent: {}
+[27.792399] (-) TimerEvent: {}
+[27.894160] (-) TimerEvent: {}
+[27.994643] (-) TimerEvent: {}
+[28.095134] (-) TimerEvent: {}
+[28.199023] (-) TimerEvent: {}
+[28.299529] (-) TimerEvent: {}
+[28.400185] (-) TimerEvent: {}
+[28.500877] (-) TimerEvent: {}
+[28.605143] (-) TimerEvent: {}
+[28.705594] (-) TimerEvent: {}
+[28.806096] (-) TimerEvent: {}
+[28.906576] (-) TimerEvent: {}
+[29.007056] (-) TimerEvent: {}
+[29.107533] (-) TimerEvent: {}
+[29.207954] (-) TimerEvent: {}
+[29.308435] (-) TimerEvent: {}
+[29.408908] (-) TimerEvent: {}
+[29.509304] (-) TimerEvent: {}
+[29.609681] (-) TimerEvent: {}
+[29.710139] (-) TimerEvent: {}
+[29.810559] (-) TimerEvent: {}
+[29.912612] (-) TimerEvent: {}
+[30.013100] (-) TimerEvent: {}
+[30.113573] (-) TimerEvent: {}
+[30.214135] (-) TimerEvent: {}
+[30.314654] (-) TimerEvent: {}
+[30.410544] (gazebo_ros2_control) StdoutLine: {'line': b'[ 75%] \x1b[1m\x1b[32mLinking CXX shared library libgazebo_hardware_plugins.so\x1b[0m\n'}
+[30.417365] (-) TimerEvent: {}
+[30.517901] (-) TimerEvent: {}
+[30.618398] (-) TimerEvent: {}
+[30.722150] (-) TimerEvent: {}
+[30.822693] (-) TimerEvent: {}
+[30.923164] (-) TimerEvent: {}
+[31.023638] (-) TimerEvent: {}
+[31.124195] (-) TimerEvent: {}
+[31.224708] (-) TimerEvent: {}
+[31.325321] (-) TimerEvent: {}
+[31.427153] (-) TimerEvent: {}
+[31.527713] (-) TimerEvent: {}
+[31.628299] (-) TimerEvent: {}
+[31.731189] (-) TimerEvent: {}
+[31.831782] (-) TimerEvent: {}
+[31.932652] (-) TimerEvent: {}
+[32.033200] (-) TimerEvent: {}
+[32.135516] (-) TimerEvent: {}
+[32.236158] (-) TimerEvent: {}
+[32.336800] (-) TimerEvent: {}
+[32.441397] (-) TimerEvent: {}
+[32.542118] (-) TimerEvent: {}
+[32.642732] (-) TimerEvent: {}
+[32.743295] (-) TimerEvent: {}
+[32.843763] (-) TimerEvent: {}
+[32.944267] (-) TimerEvent: {}
+[33.044765] (-) TimerEvent: {}
+[33.147182] (-) TimerEvent: {}
+[33.247651] (-) TimerEvent: {}
+[33.348192] (-) TimerEvent: {}
+[33.448655] (-) TimerEvent: {}
+[33.549120] (-) TimerEvent: {}
+[33.649602] (-) TimerEvent: {}
+[33.750022] (-) TimerEvent: {}
+[33.850479] (-) TimerEvent: {}
+[33.950890] (-) TimerEvent: {}
+[34.051314] (-) TimerEvent: {}
+[34.151724] (-) TimerEvent: {}
+[34.252124] (-) TimerEvent: {}
+[34.352564] (-) TimerEvent: {}
+[34.452971] (-) TimerEvent: {}
+[34.553364] (-) TimerEvent: {}
+[34.653780] (-) TimerEvent: {}
+[34.754239] (-) TimerEvent: {}
+[34.854735] (-) TimerEvent: {}
+[34.955325] (-) TimerEvent: {}
+[35.055900] (-) TimerEvent: {}
+[35.156372] (-) TimerEvent: {}
+[35.256966] (-) TimerEvent: {}
+[35.357608] (-) TimerEvent: {}
+[35.458110] (-) TimerEvent: {}
+[35.616153] (-) TimerEvent: {}
+[35.716626] (-) TimerEvent: {}
+[35.818163] (-) TimerEvent: {}
+[35.918660] (-) TimerEvent: {}
+[36.019190] (-) TimerEvent: {}
+[36.121178] (-) TimerEvent: {}
+[36.221669] (-) TimerEvent: {}
+[36.322189] (-) TimerEvent: {}
+[36.352752] (gazebo_ros2_control) StdoutLine: {'line': b'[ 75%] \x1b[0mBuilt target gazebo_hardware_plugins\x1b[0m\n'}
+[36.373814] (gazebo_ros2_control) StdoutLine: {'line': b'[100%] \x1b[1m\x1b[32mLinking CXX shared library libgazebo_ros2_control.so\x1b[0m\n'}
+[36.422352] (-) TimerEvent: {}
+[36.522997] (-) TimerEvent: {}
+[36.623581] (-) TimerEvent: {}
+[36.724163] (-) TimerEvent: {}
+[36.824705] (-) TimerEvent: {}
+[36.928170] (-) TimerEvent: {}
+[37.028621] (-) TimerEvent: {}
+[37.129151] (-) TimerEvent: {}
+[37.229631] (-) TimerEvent: {}
+[37.330167] (-) TimerEvent: {}
+[37.430653] (-) TimerEvent: {}
+[37.531158] (-) TimerEvent: {}
+[37.632253] (-) TimerEvent: {}
+[37.732987] (-) TimerEvent: {}
+[37.834233] (-) TimerEvent: {}
+[37.934810] (-) TimerEvent: {}
+[38.035434] (-) TimerEvent: {}
+[38.135979] (-) TimerEvent: {}
+[38.236544] (-) TimerEvent: {}
+[38.337725] (-) TimerEvent: {}
+[38.438621] (-) TimerEvent: {}
+[38.539204] (-) TimerEvent: {}
+[38.639790] (-) TimerEvent: {}
+[38.740344] (-) TimerEvent: {}
+[38.840919] (-) TimerEvent: {}
+[38.941444] (-) TimerEvent: {}
+[39.041961] (-) TimerEvent: {}
+[39.073230] (gazebo_ros2_control) StdoutLine: {'line': b'[100%] \x1b[0mBuilt target gazebo_ros2_control\x1b[0m\n'}
+[39.097379] (gazebo_ros2_control) CommandEnded: {'returncode': 0}
+[39.099693] (gazebo_ros2_control) JobProgress: {'identifier': 'gazebo_ros2_control', 'progress': 'install'}
+[39.105565] (gazebo_ros2_control) Command: {'cmd': ['/home/devika/.local/bin/cmake', '--install', '/home/devika/old_arm/build/gazebo_ros2_control'], 'cwd': '/home/devika/old_arm/build/gazebo_ros2_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/gazebo_ros2_control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[39.142151] (-) TimerEvent: {}
+[39.179344] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kdouble moveit_servo::velocityScalingFactorForSingularity(const moveit::core::JointModelGroup*, const VectorXd&, const Eigen::JacobiSVD<Eigen::Matrix<double, -1, -1>, 2>&, const MatrixXd&, double, double, double, rclcpp::Clock&, moveit::core::RobotStatePtr&, moveit_servo::StatusCode&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[39.179730] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:92:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Khard_stop_singularity_threshold\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[39.179972] (moveit_servo_pkg) StderrLine: {'line': b'   92 |                                            \x1b[01;35m\x1b[Kconst double hard_stop_singularity_threshold\x1b[m\x1b[K,\n'}
+[39.180253] (moveit_servo_pkg) StderrLine: {'line': b'      |                                            \x1b[01;35m\x1b[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[39.180461] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:93:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Klower_singularity_threshold\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[39.180749] (moveit_servo_pkg) StderrLine: {'line': b'   93 |                                            \x1b[01;35m\x1b[Kconst double lower_singularity_threshold\x1b[m\x1b[K,\n'}
+[39.181164] (moveit_servo_pkg) StderrLine: {'line': b'      |                                            \x1b[01;35m\x1b[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[39.181631] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:94:57:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kleaving_singularity_threshold_multiplier\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[39.181954] (moveit_servo_pkg) StderrLine: {'line': b'   94 |                                            \x1b[01;35m\x1b[Kconst double leaving_singularity_threshold_multiplier\x1b[m\x1b[K, rclcpp::Clock& clock,\n'}
+[39.182466] (moveit_servo_pkg) StderrLine: {'line': b'      |                                            \x1b[01;35m\x1b[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[39.182865] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:94:114:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kclock\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[39.183242] (moveit_servo_pkg) StderrLine: {'line': b'   94 |                                            const double leaving_singularity_threshold_multiplier, \x1b[01;35m\x1b[Krclcpp::Clock& clock\x1b[m\x1b[K,\n'}
+[39.183642] (moveit_servo_pkg) StderrLine: {'line': b'      |                                                                                                   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[39.183872] (moveit_servo_pkg) StderrLine: {'line': b'\x1b[01m\x1b[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:95:100:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kstatus\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[39.184535] (moveit_servo_pkg) StderrLine: {'line': b'   95 |                                            moveit::core::RobotStatePtr& current_state, \x1b[01;35m\x1b[KStatusCode& status\x1b[m\x1b[K)\n'}
+[39.184790] (moveit_servo_pkg) StderrLine: {'line': b'      |                                                                                        \x1b[01;35m\x1b[K~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[39.242379] (-) TimerEvent: {}
+[39.343772] (-) TimerEvent: {}
+[39.447149] (-) TimerEvent: {}
+[39.472790] (gazebo_ros2_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[39.477944] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/lib/libgazebo_ros2_control.so\n'}
+[39.481499] (gazebo_ros2_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/gazebo_ros2_control/lib/libgazebo_ros2_control.so" to ""\n'}
+[39.482022] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/lib/libgazebo_hardware_plugins.so\n'}
+[39.487733] (gazebo_ros2_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/gazebo_ros2_control/lib/libgazebo_hardware_plugins.so" to ""\n'}
+[39.488406] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/environment/library_path.sh\n'}
+[39.489661] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/environment/library_path.dsv\n'}
+[39.490162] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/include/gazebo_ros2_control\n'}
+[39.490651] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/include/gazebo_ros2_control/gazebo_ros2_control_plugin.hpp\n'}
+[39.491520] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/include/gazebo_ros2_control/gazebo_system.hpp\n'}
+[39.492378] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/include/gazebo_ros2_control/gazebo_system_interface.hpp\n'}
+[39.493181] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/gazebo_hardware_plugins.xml\n'}
+[39.494855] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/ament_index/resource_index/package_run_dependencies/gazebo_ros2_control\n'}
+[39.495490] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/ament_index/resource_index/parent_prefix_path/gazebo_ros2_control\n'}
+[39.496001] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/environment/ament_prefix_path.sh\n'}
+[39.496913] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/environment/ament_prefix_path.dsv\n'}
+[39.497390] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/environment/path.sh\n'}
+[39.498221] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/environment/path.dsv\n'}
+[39.498689] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/local_setup.bash\n'}
+[39.499138] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/local_setup.sh\n'}
+[39.499654] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/local_setup.zsh\n'}
+[39.500230] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/local_setup.dsv\n'}
+[39.500603] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/package.dsv\n'}
+[39.500990] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/ament_index/resource_index/packages/gazebo_ros2_control\n'}
+[39.501533] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/ament_index/resource_index/gazebo_ros2_control__pluginlib__plugin/gazebo_ros2_control\n'}
+[39.502013] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[39.502508] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[39.502941] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[39.503499] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/cmake/gazebo_ros2_controlConfig.cmake\n'}
+[39.504110] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/cmake/gazebo_ros2_controlConfig-version.cmake\n'}
+[39.504571] (gazebo_ros2_control) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/gazebo_ros2_control/share/gazebo_ros2_control/package.xml\n'}
+[39.508316] (gazebo_ros2_control) CommandEnded: {'returncode': 0}
+[39.547294] (-) TimerEvent: {}
+[39.566404] (gazebo_ros2_control) JobEnded: {'identifier': 'gazebo_ros2_control', 'rc': 0}
+[39.568496] (armold_urdf) JobStarted: {'identifier': 'armold_urdf'}
+[39.608933] (armold_urdf) JobProgress: {'identifier': 'armold_urdf', 'progress': 'cmake'}
+[39.612528] (armold_urdf) Command: {'cmd': ['/home/devika/.local/bin/cmake', '/home/devika/old_arm/src/armold_urdf', '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '-DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/armold_urdf'], 'cwd': '/home/devika/old_arm/build/armold_urdf', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/gazebo_ros2_control/lib:/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/armold_urdf'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[39.647502] (-) TimerEvent: {}
+[39.750159] (-) TimerEvent: {}
+[39.850692] (-) TimerEvent: {}
+[39.872450] (armold_urdf) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[39.872869] (armold_urdf) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[39.873160] (armold_urdf) StderrLine: {'line': b'  CMake.\n'}
+[39.873359] (armold_urdf) StderrLine: {'line': b'\n'}
+[39.873543] (armold_urdf) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[39.873717] (armold_urdf) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[39.873865] (armold_urdf) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[39.874018] (armold_urdf) StderrLine: {'line': b'\n'}
+[39.874242] (armold_urdf) StderrLine: {'line': b'\x1b[0m\n'}
+[39.950879] (-) TimerEvent: {}
+[40.046200] (armold_urdf) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[40.051183] (-) TimerEvent: {}
+[40.154439] (-) TimerEvent: {}
+[40.251457] (armold_urdf) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[40.254623] (-) TimerEvent: {}
+[40.286629] (armold_urdf) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[40.356168] (-) TimerEvent: {}
+[40.456881] (-) TimerEvent: {}
+[40.519217] (armold_urdf) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[40.557416] (-) TimerEvent: {}
+[40.566990] (armold_urdf) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[40.569996] (armold_urdf) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[40.573347] (armold_urdf) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[40.633683] (armold_urdf) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[40.657635] (-) TimerEvent: {}
+[40.758411] (-) TimerEvent: {}
+[40.844194] (armold_urdf) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[40.858595] (-) TimerEvent: {}
+[40.890335] (armold_urdf) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[40.891426] (armold_urdf) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[40.893187] (armold_urdf) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[40.930388] (armold_urdf) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[40.958736] (-) TimerEvent: {}
+[41.060180] (-) TimerEvent: {}
+[41.160677] (-) TimerEvent: {}
+[41.261159] (-) TimerEvent: {}
+[41.343299] (armold_urdf) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter\n'}
+[41.364151] (-) TimerEvent: {}
+[41.464728] (-) TimerEvent: {}
+[41.565337] (-) TimerEvent: {}
+[41.665884] (-) TimerEvent: {}
+[41.728478] (armold_urdf) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[41.767192] (-) TimerEvent: {}
+[41.867736] (-) TimerEvent: {}
+[41.968342] (-) TimerEvent: {}
+[42.068827] (-) TimerEvent: {}
+[42.080075] (armold_urdf) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[42.083571] (armold_urdf) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[42.086551] (armold_urdf) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[42.094104] (armold_urdf) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[42.099666] (armold_urdf) StdoutLine: {'line': b'-- Configuring done (2.2s)\n'}
+[42.110357] (armold_urdf) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[42.113933] (armold_urdf) StdoutLine: {'line': b'-- Build files have been written to: /home/devika/old_arm/build/armold_urdf\n'}
+[42.131615] (armold_urdf) CommandEnded: {'returncode': 0}
+[42.132632] (armold_urdf) JobProgress: {'identifier': 'armold_urdf', 'progress': 'build'}
+[42.132726] (armold_urdf) Command: {'cmd': ['/home/devika/.local/bin/cmake', '--build', '/home/devika/old_arm/build/armold_urdf', '--', '-j8', '-l8'], 'cwd': '/home/devika/old_arm/build/armold_urdf', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/gazebo_ros2_control/lib:/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/armold_urdf'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[42.169026] (-) TimerEvent: {}
+[42.269560] (-) TimerEvent: {}
+[42.370058] (-) TimerEvent: {}
+[42.381366] (armold_urdf) CommandEnded: {'returncode': 0}
+[42.382350] (armold_urdf) JobProgress: {'identifier': 'armold_urdf', 'progress': 'install'}
+[42.382439] (armold_urdf) Command: {'cmd': ['/home/devika/.local/bin/cmake', '--install', '/home/devika/old_arm/build/armold_urdf'], 'cwd': '/home/devika/old_arm/build/armold_urdf', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/gazebo_ros2_control/lib:/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/armold_urdf'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[42.470152] (-) TimerEvent: {}
+[42.570629] (-) TimerEvent: {}
+[42.603206] (armold_urdf) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[42.603730] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/launch\n'}
+[42.604019] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/launch/display.launch\n'}
+[42.604829] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/launch/gazebo.launch.py\n'}
+[42.608984] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/launch/gazebo.launch\n'}
+[42.612881] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/launch/display.launch.py\n'}
+[42.616761] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/urdf\n'}
+[42.617280] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/urdf/armold_urdf.csv\n'}
+[42.620276] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/urdf/armold_urdf.urdf\n'}
+[42.624814] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/config\n'}
+[42.625463] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/config/controller_manager.yaml\n'}
+[42.626842] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes\n'}
+[42.627294] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/9.STL\n'}
+[42.629244] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/base_link.STL\n'}
+[42.636249] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link5_2.STL\n'}
+[42.645048] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/8.STL\n'}
+[42.648796] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link_4.STL\n'}
+[42.659513] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link_3.STL\n'}
+[42.667942] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link5_4.STL\n'}
+[42.670805] (-) TimerEvent: {}
+[42.672005] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link_2.STL\n'}
+[42.681835] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link_1.STL\n'}
+[42.771045] (-) TimerEvent: {}
+[42.871590] (-) TimerEvent: {}
+[42.972098] (-) TimerEvent: {}
+[42.974112] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link_5.STL\n'}
+[43.072245] (-) TimerEvent: {}
+[43.172668] (-) TimerEvent: {}
+[43.273088] (-) TimerEvent: {}
+[43.333441] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link5_1.STL\n'}
+[43.373192] (-) TimerEvent: {}
+[43.396376] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/7.STL\n'}
+[43.473361] (-) TimerEvent: {}
+[43.573783] (-) TimerEvent: {}
+[43.674199] (-) TimerEvent: {}
+[43.774611] (-) TimerEvent: {}
+[43.875106] (-) TimerEvent: {}
+[43.975527] (-) TimerEvent: {}
+[44.076214] (-) TimerEvent: {}
+[44.176833] (-) TimerEvent: {}
+[44.277415] (-) TimerEvent: {}
+[44.378150] (-) TimerEvent: {}
+[44.478715] (-) TimerEvent: {}
+[44.579319] (-) TimerEvent: {}
+[44.679783] (-) TimerEvent: {}
+[44.780390] (-) TimerEvent: {}
+[44.880987] (-) TimerEvent: {}
+[44.981802] (-) TimerEvent: {}
+[45.082332] (-) TimerEvent: {}
+[45.182981] (-) TimerEvent: {}
+[45.225279] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/55.STL\n'}
+[45.283146] (-) TimerEvent: {}
+[45.383641] (-) TimerEvent: {}
+[45.438463] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link5_3.STL\n'}
+[45.452341] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/6.STL\n'}
+[45.483872] (-) TimerEvent: {}
+[45.500484] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/models\n'}
+[45.501249] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/models/ground_plane\n'}
+[45.501733] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/models/ground_plane/model.sdf\n'}
+[45.502730] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/models/ground_plane/model.config\n'}
+[45.584096] (-) TimerEvent: {}
+[45.684593] (-) TimerEvent: {}
+[45.716703] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/worlds\n'}
+[45.717236] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/worlds/custom.world\n'}
+[45.719292] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/ament_index/resource_index/package_run_dependencies/armold_urdf\n'}
+[45.719786] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/ament_index/resource_index/parent_prefix_path/armold_urdf\n'}
+[45.720100] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/environment/ament_prefix_path.sh\n'}
+[45.720551] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/environment/ament_prefix_path.dsv\n'}
+[45.721165] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/environment/path.sh\n'}
+[45.721858] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/environment/path.dsv\n'}
+[45.722503] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/local_setup.bash\n'}
+[45.723125] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/local_setup.sh\n'}
+[45.723887] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/local_setup.zsh\n'}
+[45.724355] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/local_setup.dsv\n'}
+[45.724938] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/package.dsv\n'}
+[45.725782] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/ament_index/resource_index/packages/armold_urdf\n'}
+[45.726459] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/cmake/armold_urdfConfig.cmake\n'}
+[45.726955] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/cmake/armold_urdfConfig-version.cmake\n'}
+[45.727607] (armold_urdf) StdoutLine: {'line': b'-- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/package.xml\n'}
+[45.732012] (armold_urdf) CommandEnded: {'returncode': 0}
+[45.784757] (-) TimerEvent: {}
+[45.885167] (-) TimerEvent: {}
+[45.985573] (-) TimerEvent: {}
+[46.086064] (-) TimerEvent: {}
+[46.186523] (-) TimerEvent: {}
+[46.287011] (-) TimerEvent: {}
+[46.387652] (-) TimerEvent: {}
+[46.488184] (-) TimerEvent: {}
+[46.588654] (-) TimerEvent: {}
+[46.689144] (-) TimerEvent: {}
+[46.789685] (-) TimerEvent: {}
+[46.890225] (-) TimerEvent: {}
+[46.990716] (-) TimerEvent: {}
+[47.091185] (-) TimerEvent: {}
+[47.192140] (-) TimerEvent: {}
+[47.292532] (-) TimerEvent: {}
+[47.392881] (-) TimerEvent: {}
+[47.493343] (-) TimerEvent: {}
+[47.571733] (armold_urdf) JobEnded: {'identifier': 'armold_urdf', 'rc': 0}
+[47.575517] (armold_urdf_moveit_config) JobStarted: {'identifier': 'armold_urdf_moveit_config'}
+[47.593482] (-) TimerEvent: {}
+[47.693871] (-) TimerEvent: {}
+[47.794386] (-) TimerEvent: {}
+[47.894939] (-) TimerEvent: {}
+[47.974364] (armold_urdf_moveit_config) JobProgress: {'identifier': 'armold_urdf_moveit_config', 'progress': 'cmake'}
+[47.976089] (armold_urdf_moveit_config) Command: {'cmd': ['/home/devika/.local/bin/cmake', '/home/devika/old_arm/src/armold_urdf_moveit_config', '-DCMAKE_POLICY_VERSION_MINIMUM=3.5', '-DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/armold_urdf_moveit_config'], 'cwd': '/home/devika/old_arm/build/armold_urdf_moveit_config', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'devika'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/devika/old_arm/install/gazebo_ros2_control/lib:/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins'), ('HOME', '/home/devika'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/devika'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '2175'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('QSYS_ROOTDIR', '/home/devika/intelFPGA_lite/20.1/quartus/sopc_builder/bin'), ('QT_QPA_PLATFORM_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/qt5/plugins/platforms'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/devika/old_arm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'devika'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'devika'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo-11/models::/home/devika/old_arm/install/armold_urdf/share/armold_urdf:/home/devika/robo_ws/src/armold_urdf/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/devika/miniconda3/condabin:/opt/ros/humble/bin:/home/devika/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/devika:@/tmp/.ICE-unix/2145,unix/devika:/tmp/.ICE-unix/2145'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/81ffcb7d_a22e_48d3_87cf_e5aca4cfed98'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.C33SD3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.100'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/devika/old_arm/install/armold_urdf:/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/devika/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/devika/old_arm/build/armold_urdf_moveit_config'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/devika/miniconda3/bin/conda'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/devika/old_arm/install/armold_urdf:/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/ros2_control_demo_example_7:/opt/ros/humble')]), 'shell': False}
+[47.995110] (-) TimerEvent: {}
+[48.095586] (-) TimerEvent: {}
+[48.196147] (-) TimerEvent: {}
+[48.296737] (-) TimerEvent: {}
+[48.397291] (-) TimerEvent: {}
+[48.497771] (-) TimerEvent: {}
+[48.598236] (-) TimerEvent: {}
+[48.698710] (-) TimerEvent: {}
+[48.799262] (-) TimerEvent: {}
+[48.899720] (-) TimerEvent: {}
+[49.000231] (-) TimerEvent: {}
+[49.100722] (-) TimerEvent: {}
+[49.201352] (-) TimerEvent: {}
+[49.301789] (-) TimerEvent: {}
+[49.402073] (-) TimerEvent: {}
+[49.502287] (-) TimerEvent: {}
+[49.602631] (-) TimerEvent: {}
+[49.703346] (-) TimerEvent: {}
+[49.803897] (-) TimerEvent: {}
+[49.904475] (-) TimerEvent: {}
+[50.004933] (-) TimerEvent: {}
+[50.105356] (-) TimerEvent: {}
+[50.205825] (-) TimerEvent: {}
+[50.306336] (-) TimerEvent: {}
+[50.406800] (-) TimerEvent: {}
+[50.507325] (-) TimerEvent: {}
+[50.607863] (-) TimerEvent: {}
+[51.010564] (-) TimerEvent: {}
+[51.111011] (-) TimerEvent: {}
+[51.211738] (-) TimerEvent: {}
+[51.312374] (-) TimerEvent: {}
+[51.412999] (-) TimerEvent: {}
+[51.513498] (-) TimerEvent: {}
+[51.613935] (-) TimerEvent: {}
+[51.715015] (-) TimerEvent: {}
+[51.815679] (-) TimerEvent: {}
+[51.916282] (-) TimerEvent: {}
+[52.016638] (-) TimerEvent: {}
+[52.117024] (-) TimerEvent: {}
+[52.217543] (-) TimerEvent: {}
+[52.318252] (-) TimerEvent: {}
+[52.418719] (-) TimerEvent: {}
+[52.519201] (-) TimerEvent: {}
+[52.619688] (-) TimerEvent: {}
+[52.720319] (-) TimerEvent: {}
+[52.820850] (-) TimerEvent: {}
+[52.921403] (-) TimerEvent: {}
+[53.021916] (-) TimerEvent: {}
+[53.122460] (-) TimerEvent: {}
+[53.223165] (-) TimerEvent: {}
+[53.323701] (-) TimerEvent: {}
+[53.424190] (-) TimerEvent: {}
+[53.524689] (-) TimerEvent: {}
+[53.625281] (-) TimerEvent: {}
+[53.725690] (-) TimerEvent: {}
+[53.826095] (-) TimerEvent: {}
+[53.926540] (-) TimerEvent: {}
+[54.026934] (-) TimerEvent: {}
+[54.127408] (-) TimerEvent: {}
+[54.227864] (-) TimerEvent: {}
+[54.328405] (-) TimerEvent: {}
+[54.428920] (-) TimerEvent: {}
+[54.529425] (-) TimerEvent: {}
+[54.629874] (-) TimerEvent: {}
+[54.730383] (-) TimerEvent: {}
+[54.830833] (-) TimerEvent: {}
+[54.931277] (-) TimerEvent: {}
+[55.031687] (-) TimerEvent: {}
+[55.132640] (-) TimerEvent: {}
+[55.233115] (-) TimerEvent: {}
+[55.333501] (-) TimerEvent: {}
+[55.433935] (-) TimerEvent: {}
+[55.534512] (-) TimerEvent: {}
+[55.635074] (-) TimerEvent: {}
+[55.758481] (-) TimerEvent: {}
+[55.859019] (-) TimerEvent: {}
+[55.959584] (-) TimerEvent: {}
+[56.060013] (-) TimerEvent: {}
+[56.160514] (-) TimerEvent: {}
+[56.261190] (-) TimerEvent: {}
+[56.361690] (-) TimerEvent: {}
+[56.462196] (-) TimerEvent: {}
+[56.562784] (-) TimerEvent: {}
+[56.663288] (-) TimerEvent: {}
+[56.763806] (-) TimerEvent: {}
+[56.864267] (-) TimerEvent: {}
+[56.964687] (-) TimerEvent: {}
+[57.065119] (-) TimerEvent: {}
+[57.165545] (-) TimerEvent: {}
+[57.265978] (-) TimerEvent: {}
+[57.291337] (armold_urdf_moveit_config) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[57.366161] (-) TimerEvent: {}
+[57.466689] (-) TimerEvent: {}
+[57.567234] (-) TimerEvent: {}
+[57.667613] (-) TimerEvent: {}
+[57.767978] (-) TimerEvent: {}
+[57.868468] (-) TimerEvent: {}
+[57.968872] (-) TimerEvent: {}
+[58.069271] (-) TimerEvent: {}
+[58.169765] (-) TimerEvent: {}
+[58.270248] (-) TimerEvent: {}
+[58.370714] (-) TimerEvent: {}
+[58.471182] (-) TimerEvent: {}
+[58.571788] (-) TimerEvent: {}
+[58.672309] (-) TimerEvent: {}
+[58.772761] (-) TimerEvent: {}
+[58.873320] (-) TimerEvent: {}
+[58.973859] (-) TimerEvent: {}
+[59.074247] (-) TimerEvent: {}
+[59.174683] (-) TimerEvent: {}
+[59.275335] (-) TimerEvent: {}
+[59.375974] (-) TimerEvent: {}
+[59.476440] (-) TimerEvent: {}
+[59.576863] (-) TimerEvent: {}
+[59.671160] (armold_urdf_moveit_config) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[59.677025] (-) TimerEvent: {}
+[59.777553] (-) TimerEvent: {}
+[59.877995] (-) TimerEvent: {}
+[59.978474] (-) TimerEvent: {}
+[60.078918] (-) TimerEvent: {}
+[60.179424] (-) TimerEvent: {}
+[60.279936] (-) TimerEvent: {}
+[60.380553] (-) TimerEvent: {}
+[60.481021] (-) TimerEvent: {}
+[60.581520] (-) TimerEvent: {}
+[60.681944] (-) TimerEvent: {}
+[60.782324] (-) TimerEvent: {}
+[60.882733] (-) TimerEvent: {}
+[60.983098] (-) TimerEvent: {}
+[61.083482] (-) TimerEvent: {}
+[61.183904] (-) TimerEvent: {}
+[61.284351] (-) TimerEvent: {}
+[61.384772] (-) TimerEvent: {}
+[61.485220] (-) TimerEvent: {}
+[61.560475] (armold_urdf_moveit_config) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[61.585419] (-) TimerEvent: {}
+[61.685987] (-) TimerEvent: {}
+[61.786523] (-) TimerEvent: {}
+[61.886997] (-) TimerEvent: {}
+[61.987485] (-) TimerEvent: {}
+[62.088195] (-) TimerEvent: {}
+[62.188675] (-) TimerEvent: {}
+[62.289152] (-) TimerEvent: {}
+[62.389631] (-) TimerEvent: {}
+[62.490089] (-) TimerEvent: {}
+[62.590470] (-) TimerEvent: {}
+[62.690938] (-) TimerEvent: {}
+[62.791419] (-) TimerEvent: {}
+[62.891867] (-) TimerEvent: {}
+[62.992329] (-) TimerEvent: {}
+[63.092769] (-) TimerEvent: {}
+[63.193322] (-) TimerEvent: {}
+[63.293827] (-) TimerEvent: {}
+[63.394355] (-) TimerEvent: {}
+[63.494856] (-) TimerEvent: {}
+[63.595310] (-) TimerEvent: {}
+[63.695663] (-) TimerEvent: {}
+[63.796098] (-) TimerEvent: {}
+[63.896560] (-) TimerEvent: {}
+[63.997001] (-) TimerEvent: {}
+[64.097443] (-) TimerEvent: {}
+[64.197919] (-) TimerEvent: {}
+[64.298528] (-) TimerEvent: {}
+[64.398997] (-) TimerEvent: {}
+[64.499497] (-) TimerEvent: {}
+[64.600081] (-) TimerEvent: {}
+[64.700608] (-) TimerEvent: {}
+[64.801077] (-) TimerEvent: {}
+[64.901564] (-) TimerEvent: {}
+[65.002049] (-) TimerEvent: {}
+[65.102531] (-) TimerEvent: {}
+[65.202953] (-) TimerEvent: {}
+[65.303382] (-) TimerEvent: {}
+[65.403808] (-) TimerEvent: {}
+[65.504223] (-) TimerEvent: {}
+[65.604605] (-) TimerEvent: {}
+[65.705023] (-) TimerEvent: {}
+[65.805459] (-) TimerEvent: {}
+[65.905881] (-) TimerEvent: {}
+[66.006375] (-) TimerEvent: {}
+[66.106774] (-) TimerEvent: {}
+[66.207136] (-) TimerEvent: {}
+[66.307530] (-) TimerEvent: {}
+[66.408072] (-) TimerEvent: {}
+[66.508511] (-) TimerEvent: {}
+[66.608933] (-) TimerEvent: {}
+[66.709403] (-) TimerEvent: {}
+[66.809869] (-) TimerEvent: {}
+[66.910433] (-) TimerEvent: {}
+[67.011107] (-) TimerEvent: {}
+[67.111585] (-) TimerEvent: {}
+[67.212061] (-) TimerEvent: {}
+[67.312467] (-) TimerEvent: {}
+[67.412949] (-) TimerEvent: {}
+[67.513500] (-) TimerEvent: {}
+[67.613926] (-) TimerEvent: {}
+[67.714428] (-) TimerEvent: {}
+[67.814862] (-) TimerEvent: {}
+[67.915317] (-) TimerEvent: {}
+[68.015787] (-) TimerEvent: {}
+[68.116353] (-) TimerEvent: {}
+[68.216763] (-) TimerEvent: {}
+[68.317166] (-) TimerEvent: {}
+[68.417633] (-) TimerEvent: {}
+[68.518182] (-) TimerEvent: {}
+[68.618794] (-) TimerEvent: {}
+[68.719330] (-) TimerEvent: {}
+[68.819727] (-) TimerEvent: {}
+[68.920162] (-) TimerEvent: {}
+[69.020619] (-) TimerEvent: {}
+[69.121161] (-) TimerEvent: {}
+[69.221766] (-) TimerEvent: {}
+[69.322348] (-) TimerEvent: {}
+[69.422900] (-) TimerEvent: {}
+[69.523400] (-) TimerEvent: {}
+[69.623852] (-) TimerEvent: {}
+[69.724288] (-) TimerEvent: {}
+[69.824694] (-) TimerEvent: {}
+[69.925234] (-) TimerEvent: {}
+[70.025693] (-) TimerEvent: {}
+[70.126172] (-) TimerEvent: {}
+[70.226651] (-) TimerEvent: {}
+[70.327140] (-) TimerEvent: {}
+[70.427632] (-) TimerEvent: {}
+[70.528126] (-) TimerEvent: {}
+[70.628640] (-) TimerEvent: {}
+[70.729147] (-) TimerEvent: {}
+[70.829641] (-) TimerEvent: {}
+[70.930127] (-) TimerEvent: {}
+[71.030532] (-) TimerEvent: {}
+[71.130941] (-) TimerEvent: {}
+[71.231384] (-) TimerEvent: {}
+[71.331829] (-) TimerEvent: {}
+[71.432345] (-) TimerEvent: {}
+[71.532901] (-) TimerEvent: {}
+[71.633466] (-) TimerEvent: {}
+[71.733978] (-) TimerEvent: {}
+[71.834498] (-) TimerEvent: {}
+[71.934979] (-) TimerEvent: {}
+[72.035481] (-) TimerEvent: {}
+[72.136080] (-) TimerEvent: {}
+[72.236605] (-) TimerEvent: {}
+[72.337074] (-) TimerEvent: {}
+[72.437498] (-) TimerEvent: {}
+[72.537989] (-) TimerEvent: {}
+[72.638490] (-) TimerEvent: {}
+[72.738965] (-) TimerEvent: {}
+[72.839459] (-) TimerEvent: {}
+[72.939940] (-) TimerEvent: {}

@@ -1,0 +1,185 @@
+[0.042s] Invoking command in '/home/devika/old_arm/build/gazebo_ros2_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake /home/devika/old_arm/src/gazebo_ros2_control -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/gazebo_ros2_control
+[0.402s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.402s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.402s]   CMake.
+[0.403s] 
+[0.403s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.403s]   to tell CMake that the project requires at least <min> but has been updated
+[0.403s]   to work with policies introduced by <max> or earlier.
+[0.403s] 
+[0.404s] [0m
+[1.146s] -- The C compiler identification is GNU 11.4.0
+[1.677s] -- The CXX compiler identification is GNU 11.4.0
+[1.697s] -- Detecting C compiler ABI info
+[1.832s] -- Detecting C compiler ABI info - done
+[1.858s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.859s] -- Detecting C compile features
+[1.860s] -- Detecting C compile features - done
+[1.885s] -- Detecting CXX compiler ABI info
+[2.013s] -- Detecting CXX compiler ABI info - done
+[2.041s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.043s] -- Detecting CXX compile features
+[2.046s] -- Detecting CXX compile features - done
+[2.071s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.276s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[3.750s] -- Found angles: 1.15.0 (/opt/ros/humble/share/angles/cmake)
+[4.033s] -- Found controller_manager: 2.50.0 (/opt/ros/humble/share/controller_manager/cmake)
+[5.546s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.719s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[6.164s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[6.868s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.957s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.938s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[7.947s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[8.055s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[8.174s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[8.181s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[8.233s] -- Found FastRTPS: /opt/ros/humble/include
+[8.242s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[8.264s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[8.289s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[8.347s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[8.472s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[8.474s] -- Found Threads: TRUE
+[9.153s] -- Found control_toolbox: 3.6.1 (/opt/ros/humble/share/control_toolbox/cmake)
+[9.228s] [33mCMake Warning (dev) at /opt/ros/humble/share/filters/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package):
+[9.229s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[9.229s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[9.229s]   set the policy and suppress this warning.
+[9.229s] 
+[9.229s] Call Stack (most recent call first):
+[9.229s]   /opt/ros/humble/share/filters/cmake/filtersConfig.cmake:41 (include)
+[9.229s]   /opt/ros/humble/share/control_toolbox/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[9.229s]   /opt/ros/humble/share/control_toolbox/cmake/control_toolboxConfig.cmake:41 (include)
+[9.230s]   CMakeLists.txt:7 (find_package)
+[9.230s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[9.230s] [0m
+[9.291s] -- Found gazebo_dev: 3.9.0 (/opt/ros/humble/share/gazebo_dev/cmake)
+[9.395s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2")
+[9.399s] -- Checking for module 'bullet>=2.82'
+[9.437s] --   Found bullet, version 3.05
+[9.810s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0")
+[10.022s] -- Found assimp: /usr/include (found version "5.2.0")
+[10.026s] [33mCMake Warning (dev) at /usr/share/dart/cmake/DARTFindBoost.cmake:20 (find_package):
+[10.027s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[10.027s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[10.027s]   set the policy and suppress this warning.
+[10.027s] 
+[10.028s] Call Stack (most recent call first):
+[10.028s]   /usr/share/dart/cmake/dart_dartComponent.cmake:6 (include)
+[10.028s]   /usr/share/dart/cmake/DARTConfig.cmake:73 (include)
+[10.028s]   /usr/share/dart/cmake/DARTConfig.cmake:133 (dart_traverse_components)
+[10.029s]   /usr/share/dart/cmake/DARTConfig.cmake:181 (dart_package_init)
+[10.029s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:166 (find_package)
+[10.029s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)
+[10.029s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[10.030s]   CMakeLists.txt:8 (find_package)
+[10.030s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[10.030s] [0m
+[10.083s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart
+[10.117s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:197 (find_package):
+[10.117s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[10.117s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[10.117s]   set the policy and suppress this warning.
+[10.118s] 
+[10.118s] Call Stack (most recent call first):
+[10.118s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)
+[10.118s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[10.118s]   CMakeLists.txt:8 (find_package)
+[10.118s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[10.119s] [0m
+[10.166s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time
+[10.425s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4")
+[10.457s] -- Looking for ignition-math6 -- found version 6.15.1
+[10.498s] -- Searching for dependencies of ignition-math6
+[10.504s] -- Looking for OGRE...
+[10.505s] -- OGRE_PREFIX_WATCH changed.
+[10.514s] -- Checking for module 'OGRE'
+[10.539s] --   Found OGRE, version 1.9.0
+[10.613s] -- Found Ogre Ghadamon (1.9.0)
+[10.647s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[10.647s] [33mCMake Warning (dev) at /usr/share/OGRE/cmake/modules/FindOGRE.cmake:309 (find_package):
+[10.648s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[10.648s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[10.648s]   set the policy and suppress this warning.
+[10.648s] 
+[10.648s] Call Stack (most recent call first):
+[10.648s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:213 (find_package)
+[10.648s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)
+[10.649s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[10.649s]   CMakeLists.txt:8 (find_package)
+[10.649s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[10.649s] [0m
+[10.657s] [33mCMake Warning (dev) at /usr/share/OGRE/cmake/modules/FindOGRE.cmake:318 (find_package):
+[10.657s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[10.657s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[10.657s]   set the policy and suppress this warning.
+[10.657s] 
+[10.658s] Call Stack (most recent call first):
+[10.658s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:213 (find_package)
+[10.658s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)
+[10.658s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[10.658s]   CMakeLists.txt:8 (find_package)
+[10.658s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[10.658s] [0m
+[10.665s] -- Looking for OGRE_Paging...
+[10.694s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[10.694s] -- Looking for OGRE_Terrain...
+[10.722s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[10.722s] -- Looking for OGRE_Property...
+[10.751s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[10.751s] -- Looking for OGRE_RTShaderSystem...
+[10.779s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[10.780s] -- Looking for OGRE_Volume...
+[10.808s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[10.808s] -- Looking for OGRE_Overlay...
+[10.836s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[11.325s] -- Looking for ignition-math6 -- found version 6.15.1
+[11.332s] -- Looking for ignition-transport8 -- found version 8.2.1
+[11.333s] -- Searching for dependencies of ignition-transport8
+[11.370s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3")
+[11.474s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[11.484s] -- Checking for module 'libzmq >= 4'
+[11.634s] --   Found libzmq, version 4.3.4
+[11.744s] -- Found ZeroMQ: TRUE (Required is at least version "4")
+[11.764s] -- Checking for module 'uuid'
+[11.798s] --   Found uuid, version 2.37.2
+[11.867s] -- Found UUID: TRUE
+[11.880s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[11.880s] -- Searching for dependencies of ignition-msgs5
+[11.919s] -- Looking for ignition-math6 -- found version 6.15.1
+[11.954s] -- Checking for module 'tinyxml2'
+[11.981s] --   Found tinyxml2, version 9.0.0
+[12.057s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[12.070s] -- Looking for ignition-common3 -- found version 3.14.0
+[12.071s] -- Searching for dependencies of ignition-common3
+[12.075s] -- Looking for dlfcn.h - found
+[12.080s] -- Looking for libdl - found
+[12.084s] -- Found DL: TRUE
+[12.113s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0")
+[12.117s] -- Searching for <ignition-common3> component [graphics]
+[12.123s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[12.124s] -- Searching for dependencies of ignition-common3-graphics
+[12.124s] -- Looking for ignition-math6 -- found version 6.15.1
+[12.133s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[12.134s] -- Searching for dependencies of ignition-fuel_tools4
+[12.291s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")
+[12.303s] [31mCMake Error at /usr/lib/x86_64-linux-gnu/cmake/jsoncpp/jsoncppConfig.cmake:2 (cmake_policy):
+[12.304s]   Compatibility with CMake < 3.5 has been removed from CMake.
+[12.304s] 
+[12.304s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[12.304s]   to tell CMake that the project requires at least <min> but has been updated
+[12.305s]   to work with policies introduced by <max> or earlier.
+[12.305s] 
+[12.305s]   Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
+[12.305s] Call Stack (most recent call first):
+[12.305s]   /usr/share/cmake/ignition-cmake2/cmake2/FindJSONCPP.cmake:34 (find_package)
+[12.305s]   /usr/lib/x86_64-linux-gnu/cmake/ignition-fuel_tools4/ignition-fuel_tools4-config.cmake:94 (find_package)
+[12.305s]   /usr/lib/x86_64-linux-gnu/cmake/gazebo/gazebo-config.cmake:251 (find_package)
+[12.306s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_dev-extras.cmake:3 (find_package)
+[12.306s]   /opt/ros/humble/share/gazebo_dev/cmake/gazebo_devConfig.cmake:41 (include)
+[12.306s]   CMakeLists.txt:8 (find_package)
+[12.306s] 
+[12.306s] [0m
+[12.307s] -- Configuring incomplete, errors occurred!
+[12.343s] Invoked command in '/home/devika/old_arm/build/gazebo_ros2_control' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake /home/devika/old_arm/src/gazebo_ros2_control -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/gazebo_ros2_control

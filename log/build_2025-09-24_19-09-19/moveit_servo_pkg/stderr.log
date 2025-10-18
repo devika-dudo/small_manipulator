@@ -1,0 +1,18 @@
+[01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:[m[K In function ‘[01m[Kdouble moveit_servo::velocityScalingFactorForSingularity(const moveit::core::JointModelGroup*, const VectorXd&, const Eigen::JacobiSVD<Eigen::Matrix<double, -1, -1>, 2>&, const MatrixXd&, double, double, double, rclcpp::Clock&, moveit::core::RobotStatePtr&, moveit_servo::StatusCode&)[m[K’:
+[01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:92:57:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Khard_stop_singularity_threshold[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   92 |                                            [01;35m[Kconst double hard_stop_singularity_threshold[m[K,
+      |                                            [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:93:57:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Klower_singularity_threshold[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   93 |                                            [01;35m[Kconst double lower_singularity_threshold[m[K,
+      |                                            [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:94:57:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kleaving_singularity_threshold_multiplier[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   94 |                                            [01;35m[Kconst double leaving_singularity_threshold_multiplier[m[K, rclcpp::Clock& clock,
+      |                                            [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:94:114:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kclock[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   94 |  double leaving_singularity_threshold_multiplier, [01;35m[Krclcpp::Clock& clock[m[K,
+      |                                                   [01;35m[K~~~~~~~~~~~~~~~^~~~~[m[K
+
+[01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:95:100:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstatus[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   95 |         moveit::core::RobotStatePtr& current_state, [01;35m[KStatusCode& status[m[K)
+      |                                                     [01;35m[K~~~~~~~~~~~~^~~~~~[m[K
+

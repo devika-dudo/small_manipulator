@@ -1,0 +1,130 @@
+[0.038s] Invoking command in '/home/devika/old_arm/build/moveit_servo_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/moveit_servo_pkg
+[0.641s] [  8%] [0mBuilt target moveit_servo_lib_parameters[0m
+[0.681s] [ 10%] [32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/collision_check.cpp.o[0m
+[15.947s] [ 13%] [32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/servo.cpp.o[0m
+[27.857s] [ 16%] [32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/servo_calcs.cpp.o[0m
+[80.820s] [ 18%] [32mBuilding CXX object CMakeFiles/moveit_servo_lib.dir/src/utilities.cpp.o[0m
+[85.780s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:[m[K In function ‘[01m[Kdouble moveit_servo::velocityScalingFactorForSingularity(const moveit::core::JointModelGroup*, const VectorXd&, const Eigen::JacobiSVD<Eigen::Matrix<double, -1, -1>, 2>&, const MatrixXd&, double, double, double, rclcpp::Clock&, moveit::core::RobotStatePtr&, moveit_servo::StatusCode&)[m[K’:
+[85.780s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:92:57:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Khard_stop_singularity_threshold[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[85.780s]    92 |                                            [01;35m[Kconst double hard_stop_singularity_threshold[m[K,
+[85.781s]       |                                            [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[85.781s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:93:57:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Klower_singularity_threshold[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[85.781s]    93 |                                            [01;35m[Kconst double lower_singularity_threshold[m[K,
+[85.781s]       |                                            [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[85.781s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:94:57:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kleaving_singularity_threshold_multiplier[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[85.781s]    94 |                                            [01;35m[Kconst double leaving_singularity_threshold_multiplier[m[K, rclcpp::Clock& clock,
+[85.782s]       |                                            [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[85.782s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:94:114:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kclock[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[85.782s]    94 |  double leaving_singularity_threshold_multiplier, [01;35m[Krclcpp::Clock& clock[m[K,
+[85.782s]       |                                                   [01;35m[K~~~~~~~~~~~~~~~^~~~~[m[K
+[85.782s] 
+[85.783s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/utilities.cpp:95:100:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstatus[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[85.783s]    95 |         moveit::core::RobotStatePtr& current_state, [01;35m[KStatusCode& status[m[K)
+[85.783s]       |                                                     [01;35m[K~~~~~~~~~~~~^~~~~~[m[K
+[85.783s] 
+[96.042s] [ 21%] [1m[32mLinking CXX shared library libmoveit_servo_lib.so[0m
+[97.612s] [ 24%] [0mBuilt target moveit_servo_lib[0m
+[97.647s] [ 27%] [32mBuilding CXX object CMakeFiles/pose_tracking.dir/src/pose_tracking.cpp.o[0m
+[120.249s] [ 29%] [1m[32mLinking CXX shared library libpose_tracking.so[0m
+[120.621s] [ 29%] [0mBuilt target pose_tracking[0m
+[120.649s] [ 32%] [32mBuilding CXX object CMakeFiles/servo_node.dir/src/servo_node.cpp.o[0m
+[134.233s] [ 35%] [1m[32mLinking CXX shared library libservo_node.so[0m
+[134.555s] [ 35%] [0mBuilt target servo_node[0m
+[134.617s] [ 40%] [0mBuilt target servo_controller_input[0m
+[134.651s] [ 43%] [32mBuilding CXX object CMakeFiles/servo_node_main.dir/src/servo_node_main.cpp.o[0m
+[146.576s] [ 45%] [1m[32mLinking CXX executable servo_node_main[0m
+[147.074s] [ 45%] [0mBuilt target servo_node_main[0m
+[147.105s] [ 48%] [32mBuilding CXX object CMakeFiles/keyboard_servo_node.dir/src/teleop_demo/keyboard_servo_example.cpp.o[0m
+[155.076s] [ 51%] [1m[32mLinking CXX executable keyboard_servo_node[0m
+[155.417s] [ 51%] [0mBuilt target keyboard_servo_node[0m
+[155.446s] [ 54%] [32mBuilding CXX object CMakeFiles/simple_keyboard.dir/src/teleop_demo/simple_keyboard.cpp.o[0m
+[161.226s] [ 56%] [1m[32mLinking CXX executable simple_keyboard[0m
+[161.565s] [ 56%] [0mBuilt target simple_keyboard[0m
+[161.600s] [ 59%] [32mBuilding CXX object CMakeFiles/servo_pose_tracking_demo.dir/src/cpp_interface_demo/pose_tracking_demo.cpp.o[0m
+[181.701s] [ 62%] [1m[32mLinking CXX executable servo_pose_tracking_demo[0m
+[182.203s] [ 62%] [0mBuilt target servo_pose_tracking_demo[0m
+[182.250s] [ 67%] [0mBuilt target fake_command_publisher[0m
+[182.293s] [ 72%] [0mBuilt target gtest_main[0m
+[182.341s] [ 78%] [0mBuilt target gtest[0m
+[182.379s] [ 81%] [32mBuilding CXX object CMakeFiles/test_servo_integration.dir/test/test_servo_interface.cpp.o[0m
+[216.611s] [ 83%] [1m[32mLinking CXX executable test_servo_integration[0m
+[217.148s] [ 83%] [0mBuilt target test_servo_integration[0m
+[217.179s] [ 86%] [32mBuilding CXX object CMakeFiles/test_servo_collision.dir/test/test_servo_collision.cpp.o[0m
+[248.092s] [ 89%] [1m[32mLinking CXX executable test_servo_collision[0m
+[248.546s] [ 89%] [0mBuilt target test_servo_collision[0m
+[248.582s] [ 91%] [32mBuilding CXX object CMakeFiles/test_servo_pose_tracking.dir/test/pose_tracking_test.cpp.o[0m
+[271.810s] [ 94%] [1m[32mLinking CXX executable test_servo_pose_tracking[0m
+[272.380s] [ 94%] [0mBuilt target test_servo_pose_tracking[0m
+[272.411s] [ 97%] [32mBuilding CXX object CMakeFiles/servo_calcs_unit_tests.dir/test/servo_calcs_unit_tests.cpp.o[0m
+[298.393s] [100%] [1m[32mLinking CXX executable servo_calcs_unit_tests[0m
+[298.879s] [100%] [0mBuilt target servo_calcs_unit_tests[0m
+[298.890s] Invoked command in '/home/devika/old_arm/build/moveit_servo_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/moveit_servo_pkg
+[298.895s] Invoking command in '/home/devika/old_arm/build/moveit_servo_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /home/devika/.local/bin/cmake --install /home/devika/old_arm/build/moveit_servo_pkg
+[298.997s] -- Install configuration: "Release"
+[298.997s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib.so.2.5.7
+[299.002s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib.so.2.5.7" to ""
+[299.002s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib.so
+[299.002s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib_parameters.so.2.5.7
+[299.004s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib_parameters.so.2.5.7" to ""
+[299.004s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libmoveit_servo_lib_parameters.so
+[299.004s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libpose_tracking.so
+[299.006s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/libpose_tracking.so" to ""
+[299.006s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libservo_node.so
+[299.007s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/libservo_node.so" to ""
+[299.007s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/libservo_controller_input.so
+[299.034s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/libservo_controller_input.so" to ""
+[299.034s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/servo_node_main
+[299.035s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/servo_node_main" to ""
+[299.035s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/keyboard_servo_node
+[299.036s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/keyboard_servo_node" to ""
+[299.036s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/servo_pose_tracking_demo
+[299.038s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/servo_pose_tracking_demo" to ""
+[299.038s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/fake_command_publisher
+[299.045s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/fake_command_publisher" to ""
+[299.046s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/simple_keyboard
+[299.047s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/moveit_servo_pkg/lib/moveit_servo_pkg/simple_keyboard" to ""
+[299.047s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include
+[299.047s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo
+[299.047s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/pose_tracking.h
+[299.047s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/servo_node.h
+[299.048s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/collision_check.h
+[299.048s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/servo_calcs.h
+[299.048s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/status_codes.h
+[299.048s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/servo_server.h
+[299.048s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/utilities.h
+[299.049s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/servo.h
+[299.049s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/enforce_limits.hpp
+[299.049s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/parameter_descriptor_builder.hpp
+[299.050s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/make_shared_from_pool.h
+[299.050s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/include/moveit_servo/servo_parameters.h
+[299.050s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/launch
+[299.051s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/launch/servo_example.launch.py
+[299.052s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config
+[299.052s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config/armold_urdf_simulated_config_pose_tracking.yaml
+[299.053s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config/pose_tracking_settings.yaml
+[299.053s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config/demo_rviz_config_my_robot.rviz
+[299.054s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config/simple_servo_config.rviz
+[299.055s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/config/armold_urdf_simulated_config.yaml
+[299.055s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/library_path.sh
+[299.056s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/library_path.dsv
+[299.057s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/ament_index/resource_index/package_run_dependencies/moveit_servo_pkg
+[299.058s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/ament_index/resource_index/parent_prefix_path/moveit_servo_pkg
+[299.058s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/ament_prefix_path.sh
+[299.059s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/ament_prefix_path.dsv
+[299.059s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/path.sh
+[299.059s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/environment/path.dsv
+[299.060s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/local_setup.bash
+[299.060s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/local_setup.sh
+[299.061s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/local_setup.zsh
+[299.061s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/local_setup.dsv
+[299.062s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/package.dsv
+[299.062s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/ament_index/resource_index/packages/moveit_servo_pkg
+[299.063s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/ament_index/resource_index/rclcpp_components/moveit_servo_pkg
+[299.064s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/export_moveit_servo_pkgExport.cmake
+[299.066s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/export_moveit_servo_pkgExport-release.cmake
+[299.066s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/ament_cmake_export_targets-extras.cmake
+[299.066s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/ament_cmake_export_dependencies-extras.cmake
+[299.067s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/moveit_servo_pkgConfig.cmake
+[299.067s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/cmake/moveit_servo_pkgConfig-version.cmake
+[299.068s] -- Installing: /home/devika/old_arm/install/moveit_servo_pkg/share/moveit_servo_pkg/package.xml
+[299.072s] Invoked command in '/home/devika/old_arm/build/moveit_servo_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /home/devika/.local/bin/cmake --install /home/devika/old_arm/build/moveit_servo_pkg

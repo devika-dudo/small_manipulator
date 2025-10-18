@@ -1,0 +1,88 @@
+[0.016s] Invoking command in '/home/devika/old_arm/build/ros2_control_demo_example_7': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake /home/devika/old_arm/src/ros2_control_demo_example7 -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/ros2_control_demo_example_7
+[0.123s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.414s] -- Found pluginlib: 5.1.0 (/opt/ros/humble/share/pluginlib/cmake)
+[0.501s] -- Found hardware_interface: 2.50.0 (/opt/ros/humble/share/hardware_interface/cmake)
+[0.550s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.558s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.572s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.593s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.614s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.926s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.930s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.975s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.111s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[1.115s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.147s] -- Found FastRTPS: /opt/ros/humble/include
+[1.152s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.165s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.185s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.199s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.374s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.376s] -- Found Threads: TRUE
+[1.485s] -- Found kdl_parser: 2.6.4 (/opt/ros/humble/share/kdl_parser/cmake)
+[1.508s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.510s] -- Found Eigen3: TRUE (found version "3.4.0")
+[1.510s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.517s] -- Found controller_interface: 2.50.0 (/opt/ros/humble/share/controller_interface/cmake)
+[1.528s] -- Found realtime_tools: 2.13.0 (/opt/ros/humble/share/realtime_tools/cmake)
+[1.572s] -- Found ament_cmake_pytest: 1.3.11 (/opt/ros/humble/share/ament_cmake_pytest/cmake)
+[3.700s] -- Configuring done (3.6s)
+[3.771s] -- Generating done (0.1s)
+[3.777s] -- Build files have been written to: /home/devika/old_arm/build/ros2_control_demo_example_7
+[3.788s] Invoked command in '/home/devika/old_arm/build/ros2_control_demo_example_7' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake /home/devika/old_arm/src/ros2_control_demo_example7 -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/ros2_control_demo_example_7
+[3.792s] Invoking command in '/home/devika/old_arm/build/ros2_control_demo_example_7': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/ros2_control_demo_example_7
+[3.932s] [ 20%] [32mBuilding CXX object CMakeFiles/send_trajectory.dir/reference_generator/send_trajectory.cpp.o[0m
+[10.039s] [ 40%] [1m[32mLinking CXX executable send_trajectory[0m
+[10.317s] [ 40%] [0mBuilt target send_trajectory[0m
+[10.349s] [ 60%] [32mBuilding CXX object CMakeFiles/ros2_control_demo_example_7.dir/hardware/r6bot_hardware.cpp.o[0m
+[14.621s] [ 80%] [32mBuilding CXX object CMakeFiles/ros2_control_demo_example_7.dir/controller/r6bot_controller.cpp.o[0m
+[26.002s] [100%] [1m[32mLinking CXX shared library libros2_control_demo_example_7.so[0m
+[26.849s] [100%] [0mBuilt target ros2_control_demo_example_7[0m
+[26.866s] Invoked command in '/home/devika/old_arm/build/ros2_control_demo_example_7' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/ros2_control_demo_example_7
+[26.963s] Invoking command in '/home/devika/old_arm/build/ros2_control_demo_example_7': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --install /home/devika/old_arm/build/ros2_control_demo_example_7
+[27.048s] -- Install configuration: ""
+[27.048s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/ros2_control_demo_example_7.xml
+[27.049s] -- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/ros2_control_demo_example_7.xml
+[27.050s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/include/ros2_control_demo_example_7
+[27.050s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/include/ros2_control_demo_example_7/ros2_control_demo_example_7
+[27.050s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/include/ros2_control_demo_example_7/ros2_control_demo_example_7/joint.hpp
+[27.050s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/include/ros2_control_demo_example_7/ros2_control_demo_example_7/r6bot_hardware.hpp
+[27.051s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/include/ros2_control_demo_example_7/ros2_control_demo_example_7/arduino_comms.hpp
+[27.051s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch
+[27.051s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch/view_r6bot.launch.py
+[27.052s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/urdf
+[27.052s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/urdf/armold_urdf.urdf
+[27.052s] -- Up-to-date: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch
+[27.052s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch/r6bot_controller.launch.py
+[27.053s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch/send_trajectory.launch.py
+[27.053s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/config
+[27.053s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/config/my_controllers.yaml
+[27.054s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/config/r6bot_controller.yaml
+[27.054s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/lib/ros2_control_demo_example_7/send_trajectory
+[27.054s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/ros2_control_demo_example_7/lib/ros2_control_demo_example_7/send_trajectory" to ""
+[27.055s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/lib/libros2_control_demo_example_7.so
+[27.064s] -- Set non-toolchain portion of runtime path of "/home/devika/old_arm/install/ros2_control_demo_example_7/lib/libros2_control_demo_example_7.so" to ""
+[27.064s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/library_path.sh
+[27.064s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/library_path.dsv
+[27.064s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ament_index/resource_index/package_run_dependencies/ros2_control_demo_example_7
+[27.065s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ament_index/resource_index/parent_prefix_path/ros2_control_demo_example_7
+[27.065s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/ament_prefix_path.sh
+[27.065s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/ament_prefix_path.dsv
+[27.066s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/path.sh
+[27.066s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/path.dsv
+[27.066s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.bash
+[27.067s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.sh
+[27.067s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.zsh
+[27.067s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.dsv
+[27.067s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.dsv
+[27.068s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ament_index/resource_index/packages/ros2_control_demo_example_7
+[27.068s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/ros2_control_demo_example_7
+[27.068s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ament_index/resource_index/controller_interface__pluginlib__plugin/ros2_control_demo_example_7
+[27.068s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/export_ros2_control_demo_example_7Export.cmake
+[27.069s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/export_ros2_control_demo_example_7Export-noconfig.cmake
+[27.069s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ament_cmake_export_targets-extras.cmake
+[27.069s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ament_cmake_export_dependencies-extras.cmake
+[27.069s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ros2_control_demo_example_7Config.cmake
+[27.070s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ros2_control_demo_example_7Config-version.cmake
+[27.070s] -- Installing: /home/devika/old_arm/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.xml
+[27.072s] Invoked command in '/home/devika/old_arm/build/ros2_control_demo_example_7' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --install /home/devika/old_arm/build/ros2_control_demo_example_7

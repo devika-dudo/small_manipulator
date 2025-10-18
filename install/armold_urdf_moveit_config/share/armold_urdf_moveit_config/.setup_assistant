@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: armold_urdf
+    relative_path: urdf/armold_urdf.urdf
+  srdf:
+    relative_path: config/armold_urdf.srdf
+  package_settings:
+    author_name: devika
+    author_email: devikaskumar2005@gmail.com
+    generated_timestamp: 1758298666
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/devika/old_arm/build/gazebo_ros2_control/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

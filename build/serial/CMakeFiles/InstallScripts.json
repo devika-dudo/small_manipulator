@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/devika/old_arm/build/serial/cmake_install.cmake",
+		"/home/devika/old_arm/build/serial/tests/cmake_install.cmake",
+		"/home/devika/old_arm/build/serial/gtest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

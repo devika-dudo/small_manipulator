@@ -1,0 +1,4 @@
+Invoking command in '/home/devika/old_arm/build/moveit_servo_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake /home/devika/old_arm/src/moveit_servo_pkg -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/moveit_servo_pkg
+Invoked command in '/home/devika/old_arm/build/moveit_servo_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake /home/devika/old_arm/src/moveit_servo_pkg -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/moveit_servo_pkg
+Invoking command in '/home/devika/old_arm/build/moveit_servo_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/moveit_servo_pkg -- -j8 -l8
+Invoked command in '/home/devika/old_arm/build/moveit_servo_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/moveit_servo_pkg -- -j8 -l8

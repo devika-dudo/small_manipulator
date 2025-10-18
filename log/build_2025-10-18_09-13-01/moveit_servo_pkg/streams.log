@@ -1,0 +1,199 @@
+[0.048s] Invoking command in '/home/devika/old_arm/build/moveit_servo_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake /home/devika/old_arm/src/moveit_servo_pkg -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/moveit_servo_pkg
+[0.480s] -- Found moveit_common: 2.5.9 (/opt/ros/humble/share/moveit_common/cmake)
+[0.482s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.008s] [0mmoveit_servo_pkg: You did not request a specific build type: Choosing 'Release' for maximum performance[0m
+[1.010s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.021s] -- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+[1.097s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.101s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.120s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.158s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.196s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.593s] -- Found control_toolbox: 3.6.1 (/opt/ros/humble/share/control_toolbox/cmake)
+[1.707s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.714s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.981s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.145s] [33mCMake Warning (dev) at /opt/ros/humble/share/filters/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package):
+[2.145s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[2.145s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[2.146s]   set the policy and suppress this warning.
+[2.146s] 
+[2.146s] Call Stack (most recent call first):
+[2.146s]   /opt/ros/humble/share/filters/cmake/filtersConfig.cmake:41 (include)
+[2.146s]   /opt/ros/humble/share/control_toolbox/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[2.147s]   /opt/ros/humble/share/control_toolbox/cmake/control_toolboxConfig.cmake:41 (include)
+[2.147s]   CMakeLists.txt:54 (find_package)
+[2.147s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.147s] [0m
+[2.196s] -- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)
+[2.196s] [33mCMake Warning (dev) at /opt/ros/humble/share/moveit_core/cmake/ConfigExtras.cmake:3 (find_package):
+[2.197s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[2.197s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[2.197s]   set the policy and suppress this warning.
+[2.197s] 
+[2.198s] Call Stack (most recent call first):
+[2.198s]   /opt/ros/humble/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)
+[2.198s]   CMakeLists.txt:54 (find_package)
+[2.198s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.198s] [0m
+[2.256s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread
+[2.373s] [33mCMake Warning (dev) at /opt/ros/humble/share/geometric_shapes/cmake/ConfigExtras.cmake:31 (find_package):
+[2.373s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[2.374s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[2.374s]   set the policy and suppress this warning.
+[2.374s] 
+[2.375s] Call Stack (most recent call first):
+[2.375s]   /opt/ros/humble/share/geometric_shapes/cmake/geometric_shapesConfig.cmake:41 (include)
+[2.375s]   /opt/ros/humble/share/moveit_core/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[2.375s]   /opt/ros/humble/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)
+[2.376s]   CMakeLists.txt:54 (find_package)
+[2.376s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.376s] [0m
+[2.388s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem
+[2.486s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[2.615s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.051s] -- Found moveit_ros_planning: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning/cmake)
+[3.052s] [33mCMake Warning (dev) at /opt/ros/humble/share/moveit_ros_planning/cmake/ConfigExtras.cmake:3 (find_package):
+[3.052s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[3.052s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[3.052s]   set the policy and suppress this warning.
+[3.053s] 
+[3.053s] Call Stack (most recent call first):
+[3.053s]   /opt/ros/humble/share/moveit_ros_planning/cmake/moveit_ros_planningConfig.cmake:41 (include)
+[3.053s]   CMakeLists.txt:54 (find_package)
+[3.053s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.053s] [0m
+[3.062s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono
+[3.128s] -- Found std_srvs: 4.8.0 (/opt/ros/humble/share/std_srvs/cmake)
+[3.286s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.288s] -- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[3.291s] -- Found ros_testing: 0.4.0 (/opt/ros/humble/share/ros_testing/cmake)
+[3.293s] -- Found launch_testing_ament_cmake: 1.0.8 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[3.296s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.298s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[3.298s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[3.298s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[3.298s]   the cmake_policy command to set the policy and suppress this warning.
+[3.299s] 
+[3.299s] Call Stack (most recent call first):
+[3.299s]   /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmake-extras.cmake:18 (find_package)
+[3.299s]   /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmakeConfig.cmake:41 (include)
+[3.300s]   /opt/ros/humble/share/ros_testing/cmake/ros_testing-extras.cmake:15 (find_package)
+[3.300s]   /opt/ros/humble/share/ros_testing/cmake/ros_testingConfig.cmake:41 (include)
+[3.300s]   CMakeLists.txt:188 (find_package)
+[3.300s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.300s] [0m
+[3.333s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[3.333s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[3.333s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[3.333s]   the cmake_policy command to set the policy and suppress this warning.
+[3.334s] 
+[3.334s] Call Stack (most recent call first):
+[3.334s]   /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmake-extras.cmake:18 (find_package)
+[3.334s]   /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmakeConfig.cmake:41 (include)
+[3.334s]   /opt/ros/humble/share/ros_testing/cmake/ros_testing-extras.cmake:15 (find_package)
+[3.335s]   /opt/ros/humble/share/ros_testing/cmake/ros_testingConfig.cmake:41 (include)
+[3.335s]   CMakeLists.txt:188 (find_package)
+[3.335s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.335s] [0m
+[3.339s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.339s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[3.339s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[3.342s] [33mCMake Warning (dev) at CMakeLists.txt:189 (find_package):
+[3.342s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[3.342s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[3.342s]   set the policy and suppress this warning.
+[3.343s] 
+[3.343s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.343s] [0m
+[3.348s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem
+[3.508s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[3.567s] [0mCMake Deprecation Warning at /opt/ros/humble/src/gtest_vendor/CMakeLists.txt:2 (cmake_minimum_required):
+[3.567s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[3.567s]   CMake.
+[3.567s] 
+[3.567s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[3.568s]   to tell CMake that the project requires at least <min> but has been updated
+[3.568s]   to work with policies introduced by <max> or earlier.
+[3.568s] 
+[3.568s] [0m
+[3.643s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.646s] -- Configured cppcheck include dirs: /home/devika/old_arm/src/moveit_servo_pkg/include
+[3.646s] -- Configured cppcheck exclude dirs and/or files: 
+[3.648s] -- Added test 'lint_cmake' to check CMake code style
+[3.649s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.651s] -- Added test 'xmllint' to check XML markup files
+[3.655s] -- Configuring done (3.3s)
+[4.150s] -- Generating done (0.5s)
+[4.228s] -- Build files have been written to: /home/devika/old_arm/build/moveit_servo_pkg
+[4.260s] Invoked command in '/home/devika/old_arm/build/moveit_servo_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake /home/devika/old_arm/src/moveit_servo_pkg -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/moveit_servo_pkg
+[4.264s] Invoking command in '/home/devika/old_arm/build/moveit_servo_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/moveit_servo_pkg -- -j8 -l8
+[4.434s] [ 10%] [0mBuilt target gtest[0m
+[4.434s] [ 10%] [0mBuilt target gtest_main[0m
+[4.496s] [ 21%] [0mBuilt target servo_controller_input[0m
+[4.496s] [ 21%] [0mBuilt target fake_command_publisher[0m
+[4.621s] [ 29%] [0mBuilt target moveit_servo_lib_parameters[0m
+[4.698s] [ 35%] [0mBuilt target test_servo_integration[0m
+[4.700s] [ 40%] [0mBuilt target test_servo_collision[0m
+[4.779s] [ 56%] [0mBuilt target moveit_servo_lib[0m
+[4.818s] [ 59%] [32mBuilding CXX object CMakeFiles/keyboard_servo_node.dir/src/teleop_demo/keyboard_servo_example.cpp.o[0m
+[4.833s] [ 64%] [0mBuilt target simple_keyboard[0m
+[4.843s] [ 70%] [0mBuilt target pose_tracking[0m
+[4.854s] [ 75%] [0mBuilt target servo_calcs_unit_tests[0m
+[4.882s] [ 81%] [0mBuilt target servo_node[0m
+[4.910s] [ 86%] [0mBuilt target servo_pose_tracking_demo[0m
+[4.919s] [ 91%] [0mBuilt target test_servo_pose_tracking[0m
+[4.962s] [ 97%] [0mBuilt target servo_node_main[0m
+[9.019s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:26:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kmoveit[m[K’ was not declared in this scope; did you mean ‘[01m[Kmode_t[m[K’?
+[9.020s]    26 |     std::shared_ptr<[01;31m[Kmoveit[m[K::planning_interface::MoveGroupInterface> hand_group_;
+[9.020s]       |                     [01;31m[K^~~~~~[m[K
+[9.020s]       |                     [32m[Kmode_t[m[K
+[9.020s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:26:67:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[9.020s]    26 |     std::shared_ptr<moveit::planning_interface::MoveGroupInterface[01;31m[K>[m[K hand_group_;
+[9.020s]       |                                                                   [01;31m[K^[m[K
+[9.035s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:[m[K In constructor ‘[01m[KKeyboardServoNode::KeyboardServoNode()[m[K’:
+[9.035s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:55:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kmoveit[m[K’ was not declared in this scope; did you mean ‘[01m[Kmode_t[m[K’?
+[9.035s]    55 |             hand_group_ = std::make_shared<[01;31m[Kmoveit[m[K::planning_interface::MoveGroupInterface>(
+[9.035s]       |                                            [01;31m[K^~~~~~[m[K
+[9.036s]       |                                            [32m[Kmode_t[m[K
+[9.036s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:55:32:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[9.036s]    55 |             hand_group_ = std::[01;31m[Kmake_shared<moveit::planning_interface::MoveGroupInterface>[m[K(
+[9.036s]       |                                [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[9.036s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:55:91:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_shared<<expression error> >(std::shared_ptr<rclcpp::Node>, const char [5])[m[K’
+[9.036s]    55 |             hand_group_ = [01;31m[Kstd::make_shared<moveit::planning_interface::MoveGroupInterface>([m[K
+[9.037s]       |                           [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[9.037s]    56 | [01;31m[K                shared_from_this(), "hand")[m[K;  // Use your hand group name
+[9.037s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K                                                
+[9.039s] In file included from [01m[K/usr/include/c++/11/memory:77[m[K,
+[9.039s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+[9.039s]                  from [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:1[m[K:
+[9.039s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)[m[K’
+[9.039s]   875 |     [01;36m[Kmake_shared[m[K(_Args&&... __args)
+[9.040s]       |     [01;36m[K^~~~~~~~~~~[m[K
+[9.040s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[9.040s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:55:91:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[9.040s]    55 |             hand_group_ = [01;31m[Kstd::make_shared<moveit::planning_interface::MoveGroupInterface>([m[K
+[9.040s]       |                           [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[9.041s]    56 | [01;31m[K                shared_from_this(), "hand")[m[K;  // Use your hand group name
+[9.041s]       |                 [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K                                                
+[9.062s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:[m[K In member function ‘[01m[Kvoid KeyboardServoNode::controlGripper(bool)[m[K’:
+[9.063s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:207:59:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ is not a pointer
+[9.063s]   207 |             std::vector<double> joint_values = hand_group_[01;31m[K->[m[KgetCurrentJointValues();
+[9.063s]       |                                                           [01;31m[K^~[m[K
+[9.076s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:210:42:[m[K [01;31m[Kerror: [m[K‘[01m[KGRIPPER_POSITION_OPEN[m[K’ was not declared in this scope
+[9.076s]   210 |                 joint_values[0] = open ? [01;31m[KGRIPPER_POSITION_OPEN[m[K : GRIPPER_POSITION_CLOSED;
+[9.076s]       |                                          [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[9.088s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:210:66:[m[K [01;31m[Kerror: [m[K‘[01m[KGRIPPER_POSITION_CLOSED[m[K’ was not declared in this scope
+[9.088s]   210 |                 joint_values[0] = open ? GRIPPER_POSITION_OPEN : [01;31m[KGRIPPER_POSITION_CLOSED[m[K;
+[9.088s]       |                                                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[9.088s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:211:28:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ is not a pointer
+[9.089s]   211 |                 hand_group_[01;31m[K->[m[KsetJointValueTarget(joint_values);
+[9.089s]       |                            [01;31m[K^~[m[K
+[9.089s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:[m[K In lambda function:
+[9.089s] [01m[K/home/devika/old_arm/src/moveit_servo_pkg/src/teleop_demo/keyboard_servo_example.cpp:215:32:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ is not a pointer
+[9.089s]   215 |                     hand_group_[01;31m[K->[m[KasyncMove();
+[9.089s]       |                                [01;31m[K^~[m[K
+[10.396s] gmake[2]: *** [CMakeFiles/keyboard_servo_node.dir/build.make:79: CMakeFiles/keyboard_servo_node.dir/src/teleop_demo/keyboard_servo_example.cpp.o] Error 1
+[10.397s] gmake[1]: *** [CMakeFiles/Makefile2:412: CMakeFiles/keyboard_servo_node.dir/all] Error 2
+[10.398s] gmake: *** [Makefile:146: all] Error 2
+[10.402s] Invoked command in '/home/devika/old_arm/build/moveit_servo_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/moveit_servo_pkg -- -j8 -l8

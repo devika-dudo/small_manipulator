@@ -1,0 +1,33 @@
+[0.108s] Invoking command in '/home/devika/old_arm/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/serial -- -j8 -l8
+[0.896s] [ 14%] [0mBuilt target gtest_main[0m
+[0.902s] [ 28%] [0mBuilt target gtest[0m
+[0.905s] [ 57%] [0mBuilt target serial[0m
+[0.969s] [ 71%] [0mBuilt target serial-test-timer[0m
+[0.976s] [ 85%] [0mBuilt target serial_example[0m
+[1.013s] [100%] [0mBuilt target serial-test[0m
+[1.034s] Invoked command in '/home/devika/old_arm/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/serial -- -j8 -l8
+[1.312s] Invoking command in '/home/devika/old_arm/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --install /home/devika/old_arm/build/serial
+[1.703s] -- Install configuration: ""
+[1.704s] -- Up-to-date: /home/devika/old_arm/install/serial/lib/libserial.a
+[1.716s] -- Up-to-date: /home/devika/old_arm/install/serial/include/serial/serial.h
+[1.716s] -- Up-to-date: /home/devika/old_arm/install/serial/include/serial/v8stdint.h
+[1.722s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/environment/library_path.sh
+[1.722s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/environment/library_path.dsv
+[1.723s] -- Up-to-date: /home/devika/old_arm/install/serial/share/ament_index/resource_index/package_run_dependencies/serial
+[1.727s] -- Up-to-date: /home/devika/old_arm/install/serial/share/ament_index/resource_index/parent_prefix_path/serial
+[1.727s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/environment/ament_prefix_path.sh
+[1.727s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/environment/ament_prefix_path.dsv
+[1.728s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/environment/path.sh
+[1.728s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/environment/path.dsv
+[1.728s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/local_setup.bash
+[1.728s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/local_setup.sh
+[1.729s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/local_setup.zsh
+[1.729s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/local_setup.dsv
+[1.730s] -- Installing: /home/devika/old_arm/install/serial/share/serial/package.dsv
+[1.730s] -- Up-to-date: /home/devika/old_arm/install/serial/share/ament_index/resource_index/packages/serial
+[1.732s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.732s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/cmake/ament_cmake_export_libraries-extras.cmake
+[1.732s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/cmake/serialConfig.cmake
+[1.732s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/cmake/serialConfig-version.cmake
+[1.733s] -- Up-to-date: /home/devika/old_arm/install/serial/share/serial/package.xml
+[1.744s] Invoked command in '/home/devika/old_arm/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --install /home/devika/old_arm/build/serial

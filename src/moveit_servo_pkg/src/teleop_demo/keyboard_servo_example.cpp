@@ -2,6 +2,8 @@
 #include <geometry_msgs/msg/twist_stamped.hpp>
 #include <std_msgs/msg/int8.hpp>
 #include <control_msgs/msg/joint_jog.hpp>
+#include <trajectory_msgs/msg/joint_trajectory.hpp>
+#include <sensor_msgs/msg/joint_state.hpp>  // Add this for joint state subscription
 #include <termios.h>
 #include <unistd.h>
 #include <fcntl.h>
@@ -16,7 +18,9 @@ private:
     rclcpp::Publisher<geometry_msgs::msg::TwistStamped>::SharedPtr twist_publisher_;
     rclcpp::Publisher<control_msgs::msg::JointJog>::SharedPtr joint_publisher_;
     rclcpp::Publisher<control_msgs::msg::JointJog>::SharedPtr gripper_publisher_;
+    rclcpp::Publisher<trajectory_msgs::msg::JointTrajectory>::SharedPtr gripper_trajectory_pub_;
     rclcpp::Publisher<std_msgs::msg::Int8>::SharedPtr mode_publisher_;
+    rclcpp::Subscription<sensor_msgs::msg::JointState>::SharedPtr joint_state_sub_; // Add this
     rclcpp::TimerBase::SharedPtr timer_;
     
     struct termios old_termios_;
@@ -30,9 +34,17 @@ private:
     static constexpr double LINEAR_SPEED = 0.1;   // m/s
     static constexpr double ANGULAR_SPEED = 0.5;  // rad/s
     static constexpr double JOINT_SPEED = 0.5;    // rad/s
+    
+    // Gripper parameters
+    static constexpr double GRIPPER_OPEN_POSITION = 1.0;    // Absolute positions
+    static constexpr double GRIPPER_CLOSED_POSITION = 0.0;  
+    static constexpr double GRIPPER_SERVO_STEP = 0.05;      // Small incremental step
+    
+    // Track current gripper position
+    double current_gripper_position_;
 
 public:
-    KeyboardServoNode() : Node("keyboard_servo_node"), is_cartesian_mode_(true)
+    KeyboardServoNode() : Node("keyboard_servo_node"), is_cartesian_mode_(true), current_gripper_position_(0.0)
     {
         // Initialize publishers
         twist_publisher_ = this->create_publisher<geometry_msgs::msg::TwistStamped>(
@@ -40,9 +52,19 @@ public:
         joint_publisher_ = this->create_publisher<control_msgs::msg::JointJog>(
             "/servo_node/delta_joint_cmds", 10);
         gripper_publisher_ = this->create_publisher<control_msgs::msg::JointJog>(
-            "/servo_node/delta_gripper_cmds", 10);  // Separate gripper topic
+            "/servo_node/delta_gripper_cmds", 10);
+        
+        // Add direct gripper trajectory publisher
+        gripper_trajectory_pub_ = this->create_publisher<trajectory_msgs::msg::JointTrajectory>(
+            "/hand_controller/joint_trajectory", 10);
+            
         mode_publisher_ = this->create_publisher<std_msgs::msg::Int8>(
             "/switch_command", 10);
+        
+        // Add joint state subscription to track gripper position
+        joint_state_sub_ = this->create_subscription<sensor_msgs::msg::JointState>(
+            "/joint_states", 10,
+            std::bind(&KeyboardServoNode::jointStateCallback, this, std::placeholders::_1));
         
         // Set up timer for continuous publishing
         timer_ = this->create_wall_timer(
@@ -58,6 +80,8 @@ public:
         // Start input thread
         std::thread input_thread(&KeyboardServoNode::inputLoop, this);
         input_thread.detach();
+        
+        RCLCPP_INFO(this->get_logger(), "Keyboard Servo Node initialized with gripper control");
     }
     
     ~KeyboardServoNode()
@@ -66,6 +90,18 @@ public:
     }
 
 private:
+    // Add joint state callback to track gripper position
+    void jointStateCallback(const sensor_msgs::msg::JointState::SharedPtr msg)
+    {
+        // Find joint_00 in the joint states
+        for (size_t i = 0; i < msg->name.size(); ++i) {
+            if (msg->name[i] == "joint_00") {
+                current_gripper_position_ = msg->position[i];
+                break;
+            }
+        }
+    }
+
     void setupTerminal()
     {
         tcgetattr(STDIN_FILENO, &old_termios_);
@@ -101,7 +137,11 @@ private:
         RCLCPP_INFO(this->get_logger(), "  5/6: Joint 3 +/-");
         RCLCPP_INFO(this->get_logger(), "  7/8: Joint 4 +/-");
         RCLCPP_INFO(this->get_logger(), "  9/0: Joint 5 +/-");
-        RCLCPP_INFO(this->get_logger(), "  -/=: Joint 6 +/-");
+        RCLCPP_INFO(this->get_logger(), "  -/=: Gripper servo +/- (continuous)");
+        RCLCPP_INFO(this->get_logger(), " ");
+        RCLCPP_INFO(this->get_logger(), "Gripper Control (Servo Style):");
+        RCLCPP_INFO(this->get_logger(), "  o: Open gripper gradually (hold key)");
+        RCLCPP_INFO(this->get_logger(), "  p: Close gripper gradually (hold key)");
         RCLCPP_INFO(this->get_logger(), " ");
         RCLCPP_INFO(this->get_logger(), "Control:");
         RCLCPP_INFO(this->get_logger(), "  SPACE: Stop all motion");
@@ -146,7 +186,7 @@ private:
             return;
         }
         
-        // Update timestamp for valid keys
+        // Update timestamp for valid keys (including 'o' and 'p' for servo control)
         if (isValidKey(key))
         {
             key_timestamps_[key] = std::chrono::steady_clock::now();
@@ -162,10 +202,15 @@ private:
             return true;
         }
         
-        // Joint keys
+        // Joint keys (including gripper servo)
         if (key == '1' || key == '2' || key == '3' || key == '4' || 
             key == '5' || key == '6' || key == '7' || key == '8' || 
             key == '9' || key == '0' || key == '-' || key == '=') {
+            return true;
+        }
+        
+        // Gripper servo keys
+        if (key == 'o' || key == 'p') {
             return true;
         }
         
@@ -187,9 +232,10 @@ private:
     
     void timerCallback()
     {
-            if (key_timestamps_.empty()) {
-        return;  // Skip publishing entirely
-    }
+        if (key_timestamps_.empty()) {
+            return;  // Skip publishing entirely
+        }
+        
         // Generate and publish appropriate message based on mode
         if (is_cartesian_mode_)
         {
@@ -202,9 +248,50 @@ private:
             joint_publisher_->publish(joint_msg);
         }
         
-        // Always publish gripper commands (independent of mode)
-        auto gripper_msg = generateGripperMessage();
-        gripper_publisher_->publish(gripper_msg);
+        // Gripper servo control (like cartesian/joint servo)
+        if (isKeyActive('o') || isKeyActive('p')) {
+            auto gripper_servo_msg = generateGripperServoMessage();
+            gripper_trajectory_pub_->publish(gripper_servo_msg);
+        }
+        
+        // Regular gripper servo (-/= keys)
+        if (isKeyActive('-') || isKeyActive('=')) {
+            auto gripper_msg = generateGripperMessage();
+            gripper_publisher_->publish(gripper_msg);
+        }
+    }
+    
+    // New function: Generate incremental gripper movements (like cartesian servo)
+    trajectory_msgs::msg::JointTrajectory generateGripperServoMessage()
+    {
+        trajectory_msgs::msg::JointTrajectory gripper_msg;
+        gripper_msg.joint_names = {"joint_00"};
+        
+        trajectory_msgs::msg::JointTrajectoryPoint point;
+        
+        // Calculate incremental movement based on active keys
+        double increment = 0.0;
+        if (isKeyActive('o')) increment = +GRIPPER_SERVO_STEP;   // Open incrementally
+        if (isKeyActive('p')) increment = -GRIPPER_SERVO_STEP;  // Close incrementally
+        
+        // Calculate new position
+        double new_position = current_gripper_position_ + increment;
+        
+        // Clamp to limits
+        new_position = std::max(GRIPPER_CLOSED_POSITION, std::min(GRIPPER_OPEN_POSITION, new_position));
+        
+        point.positions = {new_position};
+        point.time_from_start = rclcpp::Duration::from_seconds(0.1); // Fast execution for servo
+        
+        gripper_msg.points = {point};
+        
+        // Optional debug output
+        if (increment != 0.0) {
+            RCLCPP_DEBUG(this->get_logger(), "Gripper servo: %.3f -> %.3f (increment: %.3f)", 
+                        current_gripper_position_, new_position, increment);
+        }
+        
+        return gripper_msg;
     }
     
     void clearAllKeyStates()
@@ -277,7 +364,6 @@ private:
         if (isKeyActive('9')) joint_msg.velocities[4] = JOINT_SPEED;
         if (isKeyActive('0')) joint_msg.velocities[4] = -JOINT_SPEED;
 
-        
         return joint_msg;
     }
     
@@ -287,13 +373,13 @@ private:
         gripper_msg.header.stamp = this->get_clock()->now();
         gripper_msg.header.frame_id = "";
         
-        // Initialize gripper joint (joint 6)
-        gripper_msg.joint_names = {"joint_6"}; // or "joint_6" - adjust based on your setup
+        // Initialize gripper joint for servo control
+        gripper_msg.joint_names = {"joint_00"}; // Your gripper joint name
         gripper_msg.velocities = {0.0};
         
-        // Gripper control - check if keys are currently active
-        if (isKeyActive('-')) gripper_msg.velocities[0] = JOINT_SPEED;   // Open gripper
-        if (isKeyActive('=')) gripper_msg.velocities[0] = -JOINT_SPEED;  // Close gripper
+        // Gripper servo control - check if keys are currently active
+        if (isKeyActive('-')) gripper_msg.velocities[0] = JOINT_SPEED;   // Open gripper (servo)
+        if (isKeyActive('=')) gripper_msg.velocities[0] = -JOINT_SPEED;  // Close gripper (servo)
         
         return gripper_msg;
     }
@@ -329,3 +415,4 @@ int main(int argc, char** argv)
     rclcpp::shutdown();
     return 0;
 }
+

@@ -1,0 +1,247 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-ad0ed5ec78c2c6e7103a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "gtest",
+					"jsonFile" : "directory-gtest-Release-a2408fe1a73b92c5e636.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "/opt/ros/humble/src/gtest_vendor",
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "moveit_servo_pkg",
+					"targetIndexes" : 
+					[
+						0,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "gtest",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "fake_command_publisher::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-fake_command_publisher-Release-8966f7cb147567a895f3.json",
+					"name" : "fake_command_publisher",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "gtest::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest-Release-309ef39cdf6f73f49d0c.json",
+					"name" : "gtest",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "gtest_main::@0af4add9fe94340e763e",
+					"jsonFile" : "target-gtest_main-Release-59407e4e1a7cd6ed6b91.json",
+					"name" : "gtest_main",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "keyboard_servo_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-keyboard_servo_node-Release-63aef730b155aa8d137c.json",
+					"name" : "keyboard_servo_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_servo_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_servo_lib-Release-d3da3d96c31af03946ea.json",
+					"name" : "moveit_servo_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_servo_lib_parameters::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_servo_lib_parameters-Release-a7a7f8f653c573449a80.json",
+					"name" : "moveit_servo_lib_parameters",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "moveit_servo_pkg_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-moveit_servo_pkg_uninstall-Release-80df37a44ab834ddc863.json",
+					"name" : "moveit_servo_pkg_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pose_tracking::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pose_tracking-Release-3cdd62b44e27b06e1e3e.json",
+					"name" : "pose_tracking",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "servo_calcs_unit_tests::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-servo_calcs_unit_tests-Release-7a8b89a9b0b919858be0.json",
+					"name" : "servo_calcs_unit_tests",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "servo_controller_input::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-servo_controller_input-Release-57e5d3f244159e383d12.json",
+					"name" : "servo_controller_input",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "servo_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-servo_node-Release-7cabed166c347c096a15.json",
+					"name" : "servo_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "servo_node_main::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-servo_node_main-Release-5e002f892b6832214b29.json",
+					"name" : "servo_node_main",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "servo_pose_tracking_demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-servo_pose_tracking_demo-Release-a9cb28093ca78b878aa2.json",
+					"name" : "servo_pose_tracking_demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "simple_keyboard::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-simple_keyboard-Release-85f66da1958e1479f505.json",
+					"name" : "simple_keyboard",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_servo_collision::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_servo_collision-Release-7abcb70cd0c86e13f522.json",
+					"name" : "test_servo_collision",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_servo_integration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_servo_integration-Release-1724f7678571e8a4f184.json",
+					"name" : "test_servo_integration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_servo_pose_tracking::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_servo_pose_tracking-Release-bd9ac8e50776a2b1aed8.json",
+					"name" : "test_servo_pose_tracking",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-5b6fc1dd7da304fdfa33.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/devika/old_arm/build/moveit_servo_pkg",
+		"source" : "/home/devika/old_arm/src/moveit_servo_pkg"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

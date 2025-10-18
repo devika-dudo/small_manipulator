@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/devika/old_arm/build/moveit_servo_pkg/cmake_install.cmake",
+		"/home/devika/old_arm/build/moveit_servo_pkg/gtest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

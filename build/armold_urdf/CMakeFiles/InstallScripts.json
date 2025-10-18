@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/devika/old_arm/build/armold_urdf/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

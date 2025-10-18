@@ -1,0 +1,72 @@
+[0.067s] Invoking command in '/home/devika/old_arm/build/armold_urdf': CMAKE_PREFIX_PATH=/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/serial:/home/devika/old_arm/install/ros2_control_demo_example_7:/home/devika/old_arm/install/moveit_servo_pkg:/home/devika/old_arm/install/armold_urdf_moveit_config:/home/devika/old_arm/install/armold_urdf:/opt/ros/humble LD_LIBRARY_PATH=/home/devika/old_arm/install/gazebo_ros2_control/lib:/home/devika/old_arm/install/serial/lib:/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/home/devika/old_arm/install/moveit_servo_pkg/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /home/devika/.local/bin/cmake /home/devika/old_arm/src/armold_urdf -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/armold_urdf
+[0.176s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.176s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.177s]   CMake.
+[0.177s] 
+[0.177s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.177s]   to tell CMake that the project requires at least <min> but has been updated
+[0.177s]   to work with policies introduced by <max> or earlier.
+[0.177s] 
+[0.178s] [0m
+[0.189s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.485s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.596s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.598s] -- Added test 'lint_cmake' to check CMake code style
+[0.600s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.608s] -- Added test 'xmllint' to check XML markup files
+[0.612s] -- Configuring done (0.4s)
+[0.631s] -- Generating done (0.0s)
+[0.636s] -- Build files have been written to: /home/devika/old_arm/build/armold_urdf
+[0.661s] Invoked command in '/home/devika/old_arm/build/armold_urdf' returned '0': CMAKE_PREFIX_PATH=/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/serial:/home/devika/old_arm/install/ros2_control_demo_example_7:/home/devika/old_arm/install/moveit_servo_pkg:/home/devika/old_arm/install/armold_urdf_moveit_config:/home/devika/old_arm/install/armold_urdf:/opt/ros/humble LD_LIBRARY_PATH=/home/devika/old_arm/install/gazebo_ros2_control/lib:/home/devika/old_arm/install/serial/lib:/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/home/devika/old_arm/install/moveit_servo_pkg/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /home/devika/.local/bin/cmake /home/devika/old_arm/src/armold_urdf -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/armold_urdf
+[0.664s] Invoking command in '/home/devika/old_arm/build/armold_urdf': CMAKE_PREFIX_PATH=/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/serial:/home/devika/old_arm/install/ros2_control_demo_example_7:/home/devika/old_arm/install/moveit_servo_pkg:/home/devika/old_arm/install/armold_urdf_moveit_config:/home/devika/old_arm/install/armold_urdf:/opt/ros/humble LD_LIBRARY_PATH=/home/devika/old_arm/install/gazebo_ros2_control/lib:/home/devika/old_arm/install/serial/lib:/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/home/devika/old_arm/install/moveit_servo_pkg/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/armold_urdf -- -j8 -l8
+[0.805s] Invoked command in '/home/devika/old_arm/build/armold_urdf' returned '0': CMAKE_PREFIX_PATH=/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/serial:/home/devika/old_arm/install/ros2_control_demo_example_7:/home/devika/old_arm/install/moveit_servo_pkg:/home/devika/old_arm/install/armold_urdf_moveit_config:/home/devika/old_arm/install/armold_urdf:/opt/ros/humble LD_LIBRARY_PATH=/home/devika/old_arm/install/gazebo_ros2_control/lib:/home/devika/old_arm/install/serial/lib:/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/home/devika/old_arm/install/moveit_servo_pkg/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/armold_urdf -- -j8 -l8
+[0.808s] Invoking command in '/home/devika/old_arm/build/armold_urdf': CMAKE_PREFIX_PATH=/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/serial:/home/devika/old_arm/install/ros2_control_demo_example_7:/home/devika/old_arm/install/moveit_servo_pkg:/home/devika/old_arm/install/armold_urdf_moveit_config:/home/devika/old_arm/install/armold_urdf:/opt/ros/humble LD_LIBRARY_PATH=/home/devika/old_arm/install/gazebo_ros2_control/lib:/home/devika/old_arm/install/serial/lib:/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/home/devika/old_arm/install/moveit_servo_pkg/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /home/devika/.local/bin/cmake --install /home/devika/old_arm/build/armold_urdf
+[0.916s] -- Install configuration: ""
+[0.917s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/launch
+[0.917s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/launch/display.launch
+[0.917s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/launch/gazebo.launch.py
+[0.918s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/launch/gazebo.launch
+[0.918s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/launch/display.launch.py
+[0.918s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/urdf
+[0.918s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/urdf/armold_urdf.csv
+[0.919s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/urdf/armold_urdf.urdf
+[0.919s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/config
+[0.919s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/config/controller_manager.yaml
+[0.919s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes
+[0.920s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/9.STL
+[0.920s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/base_link.STL
+[0.920s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link5_2.STL
+[0.920s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/8.STL
+[0.921s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link_4.STL
+[0.921s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link_3.STL
+[0.921s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link5_4.STL
+[0.921s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link_2.STL
+[0.922s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link_1.STL
+[0.922s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link_5.STL
+[0.922s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link5_1.STL
+[0.922s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/7.STL
+[0.923s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/55.STL
+[0.923s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/link5_3.STL
+[0.924s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/meshes/6.STL
+[0.924s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/models
+[0.925s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/models/ground_plane
+[0.927s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/models/ground_plane/model.sdf
+[0.927s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/models/ground_plane/model.config
+[0.927s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/worlds
+[0.928s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/worlds/custom.world
+[0.928s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/ament_index/resource_index/package_run_dependencies/armold_urdf
+[0.928s] -- Installing: /home/devika/old_arm/install/armold_urdf/share/ament_index/resource_index/parent_prefix_path/armold_urdf
+[0.929s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/environment/ament_prefix_path.sh
+[0.929s] -- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/environment/ament_prefix_path.dsv
+[0.929s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/environment/path.sh
+[0.929s] -- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/environment/path.dsv
+[0.930s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/local_setup.bash
+[0.930s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/local_setup.sh
+[0.930s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/local_setup.zsh
+[0.931s] -- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/local_setup.dsv
+[0.931s] -- Installing: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/package.dsv
+[0.931s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/ament_index/resource_index/packages/armold_urdf
+[0.931s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/cmake/armold_urdfConfig.cmake
+[0.932s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/cmake/armold_urdfConfig-version.cmake
+[0.932s] -- Up-to-date: /home/devika/old_arm/install/armold_urdf/share/armold_urdf/package.xml
+[0.932s] Invoked command in '/home/devika/old_arm/build/armold_urdf' returned '0': CMAKE_PREFIX_PATH=/home/devika/old_arm/install/gazebo_ros2_control:/home/devika/old_arm/install/serial:/home/devika/old_arm/install/ros2_control_demo_example_7:/home/devika/old_arm/install/moveit_servo_pkg:/home/devika/old_arm/install/armold_urdf_moveit_config:/home/devika/old_arm/install/armold_urdf:/opt/ros/humble LD_LIBRARY_PATH=/home/devika/old_arm/install/gazebo_ros2_control/lib:/home/devika/old_arm/install/serial/lib:/home/devika/old_arm/install/ros2_control_demo_example_7/lib:/home/devika/old_arm/install/moveit_servo_pkg/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /home/devika/.local/bin/cmake --install /home/devika/old_arm/build/armold_urdf

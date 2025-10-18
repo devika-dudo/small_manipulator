@@ -1,0 +1,76 @@
+[0.029s] Invoking command in '/home/devika/old_arm/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake /home/devika/old_arm/src/serial -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/serial
+[0.374s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.374s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.374s]   CMake.
+[0.374s] 
+[0.375s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.375s]   to tell CMake that the project requires at least <min> but has been updated
+[0.375s]   to work with policies introduced by <max> or earlier.
+[0.375s] 
+[0.376s] [0m
+[1.121s] -- The C compiler identification is GNU 11.4.0
+[1.642s] -- The CXX compiler identification is GNU 11.4.0
+[1.667s] -- Detecting C compiler ABI info
+[1.801s] -- Detecting C compiler ABI info - done
+[1.827s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.829s] -- Detecting C compile features
+[1.830s] -- Detecting C compile features - done
+[1.856s] -- Detecting CXX compiler ABI info
+[1.984s] -- Detecting CXX compiler ABI info - done
+[2.010s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.012s] -- Detecting CXX compile features
+[2.014s] -- Detecting CXX compile features - done
+[2.042s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.253s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[3.868s] -- Found ament_cmake_gtest: 1.3.11 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[4.004s] [33mCMake Warning (dev) at tests/CMakeLists.txt:3 (find_package):
+[4.004s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[4.004s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[4.004s]   set the policy and suppress this warning.
+[4.004s] 
+[4.005s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.005s] [0m
+[4.541s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")
+[4.731s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[4.733s] [0mCMake Deprecation Warning at /opt/ros/humble/src/gtest_vendor/CMakeLists.txt:2 (cmake_minimum_required):
+[4.733s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[4.734s]   CMake.
+[4.734s] 
+[4.734s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[4.734s]   to tell CMake that the project requires at least <min> but has been updated
+[4.734s]   to work with policies introduced by <max> or earlier.
+[4.734s] 
+[4.735s] [0m
+[4.810s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.693s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.696s] -- Found Threads: TRUE
+[6.099s] -- Configuring done (5.7s)
+[6.329s] -- Generating done (0.2s)
+[6.427s] -- Build files have been written to: /home/devika/old_arm/build/serial
+[6.440s] Invoked command in '/home/devika/old_arm/build/serial' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake /home/devika/old_arm/src/serial -DCMAKE_INSTALL_PREFIX=/home/devika/old_arm/install/serial
+[6.444s] Invoking command in '/home/devika/old_arm/build/serial': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/devika/.local/bin/cmake --build /home/devika/old_arm/build/serial -- -j8 -l8
+[6.591s] [  7%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/unix.cc.o[0m
+[6.592s] [ 14%] [32mBuilding CXX object CMakeFiles/serial.dir/src/serial.cc.o[0m
+[6.592s] [ 21%] [32mBuilding CXX object CMakeFiles/serial.dir/src/impl/list_ports/list_ports_linux.cc.o[0m
+[6.593s] [ 35%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[6.593s] [ 35%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[8.042s] [ 42%] [1m[32mLinking CXX static library libserial.a[0m
+[8.397s] [ 50%] [1m[32mLinking CXX static library libgtest_main.a[0m
+[10.264s] [ 50%] [0mBuilt target gtest_main[0m
+[10.385s] [ 50%] [0mBuilt target serial[0m
+[10.414s] [ 57%] [32mBuilding CXX object CMakeFiles/serial_example.dir/examples/serial_example.cc.o[0m
+[10.856s] [ 64%] [1m[32mLinking CXX executable serial_example[0m
+[10.993s] [ 64%] [0mBuilt target serial_example[0m
+[11.680s] [ 71%] [1m[32mLinking CXX static library libgtest.a[0m
+[11.876s] [ 71%] [0mBuilt target gtest[0m
+[11.894s] [ 78%] [32mBuilding CXX object tests/CMakeFiles/serial-test.dir/unix_serial_tests.cc.o[0m
+[11.898s] [ 85%] [32mBuilding CXX object tests/CMakeFiles/serial-test-timer.dir/unit/unix_timer_tests.cc.o[0m
+[13.036s] In file included from [01m[K/usr/include/boost/bind.hpp:30[m[K,
+[13.036s]                  from [01m[K/home/devika/old_arm/src/serial/tests/unix_serial_tests.cc:23[m[K:
+[13.036s] [01m[K/usr/include/boost/bind.hpp:36:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: The practice of declaring the Bind placeholders (_1, _2, ...) in the global namespace is deprecated. Please use <boost/bind/bind.hpp> + using namespace boost::placeholders, or define BOOST_BIND_GLOBAL_PLACEHOLDERS to retain the current behavior.[m[K’
+[13.037s]    36 | [01;36m[KBOOST_PRAGMA_MESSAGE[m[K(
+[13.037s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[13.123s] [ 92%] [1m[32mLinking CXX executable serial-test-timer[0m
+[13.319s] [ 92%] [0mBuilt target serial-test-timer[0m
+[13.322s] [100%] [1m[32mLinking CXX executable serial-test[0m
+[13.490s] [100%] [0mBuilt target serial-test[0m
